@@ -1,5 +1,6 @@
 # Preserve original LTspice schematics byte for byte.
 *.asc -text
+*.ino -text whitespace=cr-at-eol
 *.md text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf

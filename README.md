@@ -22,7 +22,7 @@
 
 El proyecto tiene como objetivo desarrollar un dendrómetro electrónico de bajo costo para medir variaciones dimensionales del tallo o tronco mediante un sensor de desplazamiento y una etapa de acondicionamiento analógico. El alcance del proyecto incluye adquisición y procesamiento digital de la señal, comunicación Modbus RTU sobre RS485 y comunicación inalámbrica LoRa.
 
-Este primer avance contiene los esquemas de simulación del acondicionamiento analógico (AFE) en LTspice y el enlace al video proporcionado por el equipo. El firmware de adquisición y procesamiento y el informe se incorporarán cuando estén disponibles; este repositorio todavía no acredita la implementación ni la validación de las comunicaciones.
+Este avance contiene el firmware de prueba de adquisición y cálculo de posición con ADS1115, los esquemas de simulación del acondicionamiento analógico (AFE) en LTspice y el enlace al video proporcionado por el equipo. El informe está pendiente de incorporación. El firmware recibido no implementa Modbus RTU RS485 ni LoRa.
 
 ## Contenido del repositorio
 
@@ -31,6 +31,9 @@ Este primer avance contiene los esquemas de simulación del acondicionamiento an
 ├── README.md
 ├── .gitignore
 ├── .gitattributes
+├── firmware/
+│   └── dendrometro/
+│       └── dendrometro.ino
 └── simulaciones/
     └── ltspice/
         ├── README.md
@@ -38,6 +41,16 @@ Este primer avance contiene los esquemas de simulación del acondicionamiento an
         ├── AFE_Dendrometro_DC.asc
         └── AFE_Dendrometro_TRAN.asc
 ```
+
+## Firmware
+
+Archivo: [firmware/dendrometro/dendrometro.ino](firmware/dendrometro/dendrometro.ino).
+
+El código recibido configura un ADS1115 en la dirección I²C `0x48`, con SDA en GPIO 21 y SCL en GPIO 22. Lee el voltaje del cursor en el canal A0 y el voltaje de excitación en A1, y calcula la posición porcentual como `100 × Vcursor / Vexc` cuando `Vexc > 0,1 V`; en caso contrario, muestra cero.
+
+La salida por puerto serie usa 115200 baudios y muestra la lectura ADC del canal A0, ambos voltajes y la posición porcentual. El programa configura `GAIN_ONE` y `RATE_ADS1115_128SPS`, y añade una pausa de 500 ms al final de cada ciclo.
+
+El sketch incluye `Wire.h` y `Adafruit_ADS1X15.h`. Se conserva el código original recibido; no se ha compilado ni probado en hardware en este avance. Las versiones de placa y bibliotecas, el montaje completo y las instrucciones de compilación quedan pendientes de confirmar con el equipo.
 
 ## Simulaciones
 
@@ -63,7 +76,8 @@ Enlace proporcionado por el equipo. Su reproducción y los permisos de acceso no
 - [x] Descripción del proyecto, datos académicos e integrantes.
 - [x] Archivo `.gitignore`.
 - [x] Enlace al video.
-- [ ] Firmware de adquisición y procesamiento.
+- [x] Firmware de prueba de adquisición y cálculo de posición con ADS1115.
+- [ ] Implementación de comunicaciones Modbus RTU RS485 y LoRa en el firmware.
 - [ ] Instrucciones de compilación, conexiones y dependencias del firmware.
 - [ ] Informe del proyecto.
 - [ ] Resultados de simulación verificados y evidencias experimentales.
