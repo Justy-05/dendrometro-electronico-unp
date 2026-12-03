@@ -1,0 +1,46 @@
+# LTspice: resultados regenerables y archivos temporales
+*.raw
+*.log
+*.net
+*.cir
+*.op.raw
+*.fft
+*.bck
+*.bak
+*.asc~
+*.tmp
+
+# Firmware: productos de compilación
+.pio/
+build/
+dist/
+Debug/
+Release/
+*.o
+*.obj
+*.elf
+*.hex
+*.bin
+*.map
+
+# Entornos locales y credenciales
+.env
+.env.*
+!.env.example
+secrets.h
+secrets.local.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
