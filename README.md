@@ -22,7 +22,7 @@
 
 El proyecto tiene como objetivo desarrollar un dendrómetro electrónico de bajo costo para medir variaciones dimensionales del tallo o tronco mediante un sensor de desplazamiento y una etapa de acondicionamiento analógico. El alcance del proyecto incluye adquisición y procesamiento digital de la señal, comunicación Modbus RTU sobre RS485 y comunicación inalámbrica LoRa.
 
-Este avance contiene el firmware de prueba de adquisición y cálculo de posición con ADS1115, los esquemas de simulación del acondicionamiento analógico (AFE) en LTspice y el enlace al video proporcionado por el equipo. El informe está pendiente de incorporación. El firmware recibido no implementa Modbus RTU RS485 ni LoRa.
+Este avance contiene el firmware de prueba de adquisición y cálculo de posición con ADS1115, los esquemas de simulación del acondicionamiento analógico (AFE) en LTspice, el código de análisis y gráficas en MATLAB y el enlace al video proporcionado por el equipo. El informe está pendiente de incorporación. El firmware recibido no implementa Modbus RTU RS485 ni LoRa.
 
 ## Contenido del repositorio
 
@@ -35,11 +35,13 @@ Este avance contiene el firmware de prueba de adquisición y cálculo de posici�
 │   └── dendrometro/
 │       └── dendrometro.ino
 └── simulaciones/
-    └── ltspice/
-        ├── README.md
-        ├── AFE_Dendrometro_AC.asc
-        ├── AFE_Dendrometro_DC.asc
-        └── AFE_Dendrometro_TRAN.asc
+    ├── ltspice/
+    │   ├── README.md
+    │   ├── AFE_Dendrometro_AC.asc
+    │   ├── AFE_Dendrometro_DC.asc
+    │   └── AFE_Dendrometro_TRAN.asc
+    └── matlab/
+        └── CODIGOS_PROYECTO_1.m
 ```
 
 ## Firmware
@@ -64,6 +66,16 @@ Los tres archivos originales se conservan sin modificaciones en [simulaciones/lt
 
 Consulta las [instrucciones de ejecución y las limitaciones del modelo](simulaciones/ltspice/README.md).
 
+### MATLAB
+
+Archivo: [simulaciones/matlab/CODIGOS_PROYECTO_1.m](simulaciones/matlab/CODIGOS_PROYECTO_1.m).
+
+El archivo contiene secciones de cálculo y generación de gráficas del proyecto: transferencia ideal del sensor, respuesta en frecuencia del filtro RC, ajuste lineal de los datos experimentales incluidos, sensibilidad local, dispersión de mediciones y reconstrucciones teóricas de los análisis DC, AC y transitorio.
+
+Para usarlo, abre el archivo en MATLAB y ejecuta la sección que quieras revisar. Las llamadas a `exportgraphics` guardan figuras PNG en la carpeta de trabajo actual. Algunas secciones ejecutan `clear`, `clc` y `close all`; guarda tu trabajo antes de ejecutarlas.
+
+Se conserva el archivo original recibido, incluidos sus datos y salidas guardadas. No se ha ejecutado nuevamente en este avance. Las curvas calculadas a partir de modelos teóricos no sustituyen los resultados exportados directamente de LTspice.
+
 ## Video del proyecto
 
 [Ver el video en Google Drive](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk)
@@ -73,6 +85,7 @@ Enlace proporcionado por el equipo. Su reproducción y los permisos de acceso no
 ## Estado de los entregables
 
 - [x] Archivos fuente de simulación LTspice: DC, AC y transitorio.
+- [x] Código MATLAB de análisis y generación de gráficas.
 - [x] Descripción del proyecto, datos académicos e integrantes.
 - [x] Archivo `.gitignore`.
 - [x] Enlace al video.

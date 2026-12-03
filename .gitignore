@@ -10,6 +10,10 @@
 *.asc~
 *.tmp
 
+# MATLAB: archivos temporales y de respaldo
+*.asv
+*.m~
+
 # Firmware: productos de compilación
 .pio/
 build/
