@@ -1,98 +1,46 @@
 # Dendrómetro electrónico de bajo costo
 
-**Adquisición digital, comunicación Modbus RTU RS485 y comunicación inalámbrica LoRa**
+Sensor TT Electronics Model 404, adquisición con ESP32 y ADS1115, Modbus RTU RS485 y enlace LoRa a un receptor ESP32-C3 con Bluetooth LE.
 
-## Información académica
+Universidad Nacional de Piura · Facultad de Ciencias · Ingeniería Electrónica y Telecomunicaciones. Curso: Instrumentación Industrial – Unidad II: Medición de variables industriales.
 
-| Campo | Información |
-| --- | --- |
-| Proyecto | Dendrómetro electrónico de bajo costo con adquisición digital, comunicación Modbus RTU RS485 y comunicación inalámbrica LoRa |
-| Curso | Instrumentación Industrial – Unidad II: Medición de variables industriales |
-| Carrera | Ingeniería Electrónica y Telecomunicaciones |
-| Universidad | Universidad Nacional de Piura |
-| Facultad | Facultad de Ciencias |
+Integrantes: Crisanto Checa Justy Jair, Ruiz Lupuche David Israel y Viera Cabezudo Aarón Eduardo.
 
-### Integrantes
+## Estado del proyecto
 
-- Crisanto Checa Justy Jair
-- Ruiz Lupuche David Israel
-- Viera Cabezudo Aarón Eduardo
+Actualización documental: 16 de diciembre de 2026. Se incorporan los materiales disponibles y la prueba de recepción del 15 de diciembre. Hay cinco paquetes LoRa consecutivos observados en el celular. Esto verifica el enlace en esa prueba; quedan pendientes las pruebas de alcance, autonomía y estabilidad prolongada. No se ha ejecutado un ensayo en almendro.
 
-## Descripción del proyecto
+El RX diagnóstico v2 se compiló y fue utilizado en la prueba. El RX terminal v3 también se compiló y presenta los paquetes como texto organizado; su funcionamiento físico queda por confirmar. El TX se conserva tal como fue proporcionado por el autor.
 
-El proyecto tiene como objetivo desarrollar un dendrómetro electrónico de bajo costo para medir variaciones dimensionales del tallo o tronco mediante un sensor de desplazamiento y una etapa de acondicionamiento analógico. El alcance del proyecto incluye adquisición y procesamiento digital de la señal, comunicación Modbus RTU sobre RS485 y comunicación inalámbrica LoRa.
+## Guía de reproducción
 
-Este avance contiene el firmware de prueba de adquisición y cálculo de posición con ADS1115, los esquemas de simulación del acondicionamiento analógico (AFE) en LTspice, el código de análisis y gráficas en MATLAB y el enlace al video proporcionado por el equipo. El informe está pendiente de incorporación. El firmware recibido no implementa Modbus RTU RS485 ni LoRa.
+1. Revisar [conexiones y mapa Modbus](docs/CONEXIONES.md), las [capturas de circuitos](capturas_circuitos/README.md) y la [lista de materiales con costos pendientes](BOM_costos_por_completar.csv).
+2. Elegir y cargar el [firmware de cada nodo](firmware/README.md). El sketch antiguo `firmware/dendrometro` se conserva como antecedente; no corresponde a la adquisición actual.
+3. Conectar el celular siguiendo la [guía de Serial Bluetooth Terminal](docs/OPERACION_CELULAR.md).
+4. Consultar la [evidencia y límites del enlace LoRa](docs/VALIDACION_LORA.md).
+5. Ejecutar el [análisis MATLAB y consultar los datos experimentales](analisis/README.md).
+6. Revisar los [planos mecánicos y las cotas pendientes](mecanica/README.md) antes de fabricar.
 
-## Contenido del repositorio
+## Medición y calibración
+
+La medición actual utiliza `ratio = A2 / A1`, donde A2 es el cursor directo y A1 la excitación. La ecuación obtenida es:
 
 ```text
-.
-├── README.md
-├── .gitignore
-├── .gitattributes
-├── firmware/
-│   └── dendrometro/
-│       └── dendrometro.ino
-└── simulaciones/
-    ├── ltspice/
-    │   ├── README.md
-    │   ├── AFE_Dendrometro_AC.asc
-    │   ├── AFE_Dendrometro_DC.asc
-    │   └── AFE_Dendrometro_TRAN.asc
-    └── matlab/
-        └── CODIGOS_PROYECTO_1.m
+D_mm = 32.5540351972 - 12.2675969460 × ratio
 ```
 
-## Firmware
+Sobre los 12 resúmenes de calibración: R² = 0.997854, RMSE = 0.161697 mm e histéresis máxima observada = 0.213983 mm. Son resultados del conjunto disponible, no una certificación de exactitud. La dispersión dentro de cada punto se analiza por separado.
 
-Archivo: [firmware/dendrometro/dendrometro.ino](firmware/dendrometro/dendrometro.ino).
+La primera prueba comprueba la respuesta eléctrica del Model 404. El análisis térmico utiliza solamente la ventana estable identificada en los datos y no establece inmunidad térmica general; la compensación del firmware está desactivada. No se reconstruyen las muestras individuales de la calibración final que no están disponibles.
 
-El código recibido configura un ADS1115 en la dirección I²C `0x48`, con SDA en GPIO 21 y SCL en GPIO 22. Lee el voltaje del cursor en el canal A0 y el voltaje de excitación en A1, y calcula la posición porcentual como `100 × Vcursor / Vexc` cuando `Vexc > 0,1 V`; en caso contrario, muestra cero.
+## Manual editable
 
-La salida por puerto serie usa 115200 baudios y muestra la lectura ADC del canal A0, ambos voltajes y la posición porcentual. El programa configura `GAIN_ONE` y `RATE_ADS1115_128SPS`, y añade una pausa de 500 ms al final de cada ciclo.
+Se incorpora el [manual HardwareX v02](documentacion/README.md) como documento previo, con una nota que identifica las actualizaciones de LoRa posteriores.
 
-El sketch incluye `Wire.h` y `Adafruit_ADS1X15.h`. Se conserva el código original recibido; no se ha compilado ni probado en hardware en este avance. Las versiones de placa y bibliotecas, el montaje completo y las instrucciones de compilación quedan pendientes de confirmar con el equipo.
+## Materiales conservados
 
-## Simulaciones
+- [Simulaciones LTspice originales](simulaciones/ltspice/README.md) y [MATLAB inicial](simulaciones/matlab/CODIGOS_PROYECTO_1.m).
+- [Firmware inicial ADS1115](firmware/dendrometro/dendrometro.ino), como antecedente histórico.
+- [Video proporcionado por el equipo](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk). Acceso no verificado en esta actualización.
 
-Los tres archivos originales se conservan sin modificaciones en [simulaciones/ltspice](simulaciones/ltspice/).
-
-| Archivo | Análisis configurado | Finalidad |
-| --- | --- | --- |
-| [AFE_Dendrometro_DC.asc](simulaciones/ltspice/AFE_Dendrometro_DC.asc) | Punto de operación con cinco posiciones del sensor | Examinar las tensiones en SENSOR, BUFFER y ADC para posiciones de 0 %, 25 %, 50 %, 75 % y 100 %. |
-| [AFE_Dendrometro_AC.asc](simulaciones/ltspice/AFE_Dendrometro_AC.asc) | Barrido AC de 0,01 a 100 Hz, con 100 puntos por década | Examinar la respuesta en frecuencia del acondicionamiento y del filtro. |
-| [AFE_Dendrometro_TRAN.asc](simulaciones/ltspice/AFE_Dendrometro_TRAN.asc) | Transitorio de 120 s | Examinar la respuesta a un desplazamiento sinusoidal de 0,05 Hz. |
-
-Consulta las [instrucciones de ejecución y las limitaciones del modelo](simulaciones/ltspice/README.md).
-
-### MATLAB
-
-Archivo: [simulaciones/matlab/CODIGOS_PROYECTO_1.m](simulaciones/matlab/CODIGOS_PROYECTO_1.m).
-
-El archivo contiene secciones de cálculo y generación de gráficas del proyecto: transferencia ideal del sensor, respuesta en frecuencia del filtro RC, ajuste lineal de los datos experimentales incluidos, sensibilidad local, dispersión de mediciones y reconstrucciones teóricas de los análisis DC, AC y transitorio.
-
-Para usarlo, abre el archivo en MATLAB y ejecuta la sección que quieras revisar. Las llamadas a `exportgraphics` guardan figuras PNG en la carpeta de trabajo actual. Algunas secciones ejecutan `clear`, `clc` y `close all`; guarda tu trabajo antes de ejecutarlas.
-
-Se conserva el archivo original recibido, incluidos sus datos y salidas guardadas. No se ha ejecutado nuevamente en este avance. Las curvas calculadas a partir de modelos teóricos no sustituyen los resultados exportados directamente de LTspice.
-
-## Video del proyecto
-
-[Ver el video en Google Drive](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk)
-
-Enlace proporcionado por el equipo. Su reproducción y los permisos de acceso no se han verificado en este avance.
-
-## Estado de los entregables
-
-- [x] Archivos fuente de simulación LTspice: DC, AC y transitorio.
-- [x] Código MATLAB de análisis y generación de gráficas.
-- [x] Descripción del proyecto, datos académicos e integrantes.
-- [x] Archivo `.gitignore`.
-- [x] Enlace al video.
-- [x] Firmware de prueba de adquisición y cálculo de posición con ADS1115.
-- [ ] Implementación de comunicaciones Modbus RTU RS485 y LoRa en el firmware.
-- [ ] Instrucciones de compilación, conexiones y dependencias del firmware.
-- [ ] Informe del proyecto.
-- [ ] Resultados de simulación verificados y evidencias experimentales.
-
-Los parámetros descritos corresponden a los archivos recibidos; no se presentan como resultados de una ejecución nueva de LTspice.
+Los archivos nativos de PCB no se incorporan: se publican únicamente las capturas solicitadas. Las cotas de agujeros, separadores y montaje completo siguen pendientes. El manual previo se complementa aquí con documentación actualizada; no se inventan resultados de campo ni precios.

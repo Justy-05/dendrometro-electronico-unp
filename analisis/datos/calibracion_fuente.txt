@@ -1,0 +1,12 @@
+Ciclo=1 | Sentido=A | Dref=20.230 mm | T=28.2195 C | Vexc=3.293951 V | Vdirect=3.293671 V | Ratio=0.99991508 | SD_ratio=0.0000126745 | Vfil=0.148009 | MCP=0.148090
+Ciclo=1 | Sentido=A | Dref=22.420 mm | T=28.3215 C | Vexc=3.294152 V | Vdirect=2.725149 V | Ratio=0.82726874 | SD_ratio=0.0000910849 | Vfil=0.157025 | MCP=0.157101
+Ciclo=1 | Sentido=A | Dref=24.610 mm | T=28.1988 C | Vexc=3.294313 V | Vdirect=2.149820 V | Ratio=0.65258542 | SD_ratio=0.0000473957 | Vfil=0.169483 | MCP=0.169538
+Ciclo=1 | Sentido=A | Dref=26.770 mm | T=28.0805 C | Vexc=3.294302 V | Vdirect=1.592187 V | Ratio=0.48331531 | SD_ratio=0.0001606610 | Vfil=0.179052 | MCP=0.179104
+Ciclo=1 | Sentido=A | Dref=28.870 mm | T=28.1566 C | Vexc=3.294338 V | Vdirect=1.007430 V | Ratio=0.30580646 | SD_ratio=0.0001150148 | Vfil=0.191827 | MCP=0.191896
+Ciclo=1 | Sentido=A | Dref=30.200 mm | T=28.1703 C | Vexc=3.294382 V | Vdirect=0.565246 V | Ratio=0.17157879 | SD_ratio=0.0000693195 | Vfil=0.210666 | MCP=0.210745
+Ciclo=1 | Sentido=D | Dref=30.200 mm | T=28.0324 C | Vexc=3.294378 V | Vdirect=0.565608 V | Ratio=0.17168880 | SD_ratio=0.0000733418 | Vfil=0.222215 | MCP=0.222345
+Ciclo=1 | Sentido=D | Dref=28.870 mm | T=28.1063 C | Vexc=3.294438 V | Vdirect=1.044994 V | Ratio=0.31719944 | SD_ratio=0.0000562063 | Vfil=0.247280 | MCP=0.247346
+Ciclo=1 | Sentido=D | Dref=26.770 mm | T=28.1859 C | Vexc=3.294458 V | Vdirect=1.596118 V | Ratio=0.48448578 | SD_ratio=0.0002065489 | Vfil=0.263690 | MCP=0.263680
+Ciclo=1 | Sentido=D | Dref=24.610 mm | T=28.0223 C | Vexc=3.294491 V | Vdirect=2.161409 V | Ratio=0.65606785 | SD_ratio=0.0000795302 | Vfil=0.274507 | MCP=0.274503
+Ciclo=1 | Sentido=D | Dref=22.420 mm | T=27.9141 C | Vexc=3.294456 V | Vdirect=2.739263 V | Ratio=0.83147636 | SD_ratio=0.0000654728 | Vfil=0.282076 | MCP=0.282064
+Ciclo=1 | Sentido=D | Dref=20.230 mm | T=27.8879 C | Vexc=3.294448 V | Vdirect=3.236703 V | Ratio=0.98247217 | SD_ratio=0.0004372600 | Vfil=0.291213 | MCP=0.291253

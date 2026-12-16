@@ -5,3 +5,7 @@
 *.md text eol=lf
 .gitignore text eol=lf
 .gitattributes text eol=lf
+*.pdf binary
+*.png binary
+*.docx binary
+firmware/RX_DENDRO_*/*.ino whitespace=cr-at-eol,-blank-at-eof

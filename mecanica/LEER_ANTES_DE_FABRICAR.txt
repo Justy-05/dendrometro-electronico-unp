@@ -1,0 +1,6 @@
+La placa STL es un volumen cerrado de 180 x 60 x 2.15 mm y no tiene taladros.
+Las medidas de las interfaces de montaje no estan disponibles. El ensamblaje completo no se ha reconstruido.
+La escala del STL se interpreta en mm. Verificar estas dimensiones al importar en el laminador.
+Imprimir en polimero sirve para comprobar volumen y distribucion; no reproduce la rigidez, dilatacion o estabilidad de la base de acero calibrada.
+No transferir automaticamente la ecuacion de calibracion a una estructura impresa. Recalibrar y caracterizar el nuevo montaje.
+El PDF tiene una pagina de plantilla 1:1 y una pagina conceptual sin escala. Verificar la regla de 50 mm antes de usar la plantilla.

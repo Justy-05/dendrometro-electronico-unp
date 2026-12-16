@@ -1,0 +1,23 @@
+                metricas                 valores
+    ________________________________    _________
+
+    {'intercepto_mm'               }       32.554
+    {'pendiente_mm_por_ratio'      }      -12.268
+    {'R2'                          }      0.99785
+    {'MAE_mm'                      }      0.13766
+    {'RMSE_mm'                     }       0.1617
+    {'error_max_mm'                }      0.27146
+    {'desviacion_max_pct_intervalo'}       2.7228
+    {'histeresis_max_mm'           }      0.21398
+    {'histeresis_pct_intervalo'    }       2.1463
+    {'SD_media_um'                 }       1.4461
+    {'SD_mediana_um'               }      0.93769
+    {'SD_max_um'                   }       5.3641
+    {'sensibilidad_ratio_por_mm'   }    -0.081341
+    {'sensibilidad_mV_por_mm'      }      -267.95
+    {'kT_aparente_um_C'            }      0.11918
+    {'R2_termico'                  }     0.085809
+    {'termica_pp_um'               }        0.447
+
+ANALISIS CORRECTO: 8 figuras PNG/PDF y tablas derivadas.
+SIN ENSAYO VEGETAL: plantilla vacia. No se generan resultados biologicos.
