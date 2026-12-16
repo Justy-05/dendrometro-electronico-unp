@@ -1,9 +1,5 @@
 # Lista de materiales y costos
 
-[Lista de materiales y precios](BOM_costos_por_completar.csv) · [Excel de origen](BOM_Dendrometro.xlsx).
-
-Los importes se expresan en soles peruanos (PEN). El CSV incorpora los precios del Excel y las correcciones indicadas por el autor: fusible S/ 0.50, conjunto de dos PCB S/ 34.50 y base completa S/ 30.00. El Excel se conserva como fuente original; para los importes del proyecto consultar el CSV y este resumen.
-
 ## Desglose del presupuesto
 
 | Componente | Cantidad | Precio unitario (S/) | Importe (S/) |
