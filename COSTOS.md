@@ -2,15 +2,15 @@
 
 [Lista de materiales y precios](BOM_costos_por_completar.csv) · [Excel de origen](BOM_Dendrometro.xlsx).
 
-Los importes se expresan en soles peruanos (PEN). El CSV incorpora los precios del Excel y las correcciones indicadas por el autor: fusible S/ 0.50, PCB principal S/ 34.50 y base completa S/ 30.00. El Excel se conserva como fuente original; para los importes del proyecto consultar el CSV y este resumen.
+Los importes se expresan en soles peruanos (PEN). El CSV incorpora los precios del Excel y las correcciones indicadas por el autor: fusible S/ 0.50, conjunto de dos PCB S/ 34.50 y base completa S/ 30.00. El Excel se conserva como fuente original; para los importes del proyecto consultar el CSV y este resumen.
 
 | Concepto | Importe PEN |
 | --- | ---: |
-| Hardware, incluida la base mecánica | 441.97 |
-| Adaptador USB–RS485 externo | 9.19 |
-| Total de materiales con adaptador externo | 451.16 |
+| Materiales, incluida la base y las dos PCB | 436.47 |
+| Adaptador USB–RS485 incluido en el presupuesto | 9.19 |
+| **Total del presupuesto** | **445.66** |
 
-La base y la PCB principal fueron fabricadas por los autores con materiales comprados en Piura. Los S/ 30.00 de la base incluyen el soporte, los pernos y las abrazaderas. El fusible se compró en Piura por S/ 0.50; el portafusible permanece como partida separada.
+La base y las dos PCB fueron fabricadas por los autores con materiales comprados en Piura. Los S/ 34.50 corresponden al conjunto de ambas PCB (transmisor y receptor); no se suma un costo separado por la PCB del receptor. El adaptador USB–RS485 forma parte del presupuesto total. Los S/ 30.00 de la base incluyen el soporte, los pernos y las abrazaderas. El fusible se compró en Piura por S/ 0.50; el portafusible permanece como partida separada.
 
 No se utilizó el condensador de sensado de batería: se retiró esa partida del presupuesto. Se conservan los condensadores de desacoplo y filtrado que sí aparecen en la lista. Los conjuntos RA-02 incluyen sus antenas y no se duplican sus costos.
 
