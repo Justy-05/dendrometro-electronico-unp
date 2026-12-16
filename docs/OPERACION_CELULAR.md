@@ -5,12 +5,7 @@
 3. Si solicita un perfil, elegir **Nordic UART**. La app debe descubrir el servicio y activar las notificaciones de su característica TX.
 4. Volver a **Terminal**. Si todavía figura desconectado, tocar el icono de conexión. Los textos aparecen en la zona central de recepción.
 5. Esperar un bloque completo del transmisor: en la prueba fueron unos 72–75 segundos. La bienvenida confirma BLE; los valores del sensor solamente aparecen cuando llega un paquete LoRa.
-
-El receptor transmite fragmentos cortos y el terminal los concatena. Con v3 cada paquete forma un bloque legible con diámetro, radio, delta, temperatura, SD, batería, bloque TX, estado, RSSI y SNR. Los mensajes ALIVE se envían únicamente al puerto Serial. Con v2 seguirán apareciendo ALIVE; cambiar de app no elimina mensajes enviados por el firmware.
-
-Si los textos se presentan como hexadecimal, seleccionar visualización de texto. Mantener el salto de línea LF. El formato es texto, no un gráfico ni un archivo CSV automático. Guardar la recepción mediante la función de registro de la app si está disponible en su versión.
-
-Si no aparece el dispositivo, desconectar otras apps, buscar otra vez y comprobar alimentación y arranque del receptor. Hubo un problema intermitente de arranque en la placa: medir 3.3 V sin carga variable no descarta reinicios. No modificar pistas sin confirmar continuidad y causa.
+6. El receptor transmite fragmentos cortos y el terminal los concatena.
 
 
 ## Captura del receptor LoRa
