@@ -51,9 +51,3 @@ Cara superior de cobre, con sus pistas y pads. [Consultar o descargar el PDF F.C
 Cara inferior de cobre, con sus pistas, pads y zonas. [Consultar o descargar el PDF B.Cu](PCB_DENDROMETRO-B_Cu.pdf).
 
 Las imágenes reproducen cada PDF por separado, conservando su orientación y colores. Para imprimir, utilizar el PDF correspondiente y comprobar escala y orientación según el proceso de fabricación.
-
-## Alcance
-
-Las vistas documentan el diseño recibido. No se ejecutó una validación ERC/DRC ni una prueba física nueva, y no se alteraron conexiones ni se rellenaron zonas. No fabricar a partir del PNG o de su reproducción en Word. El proyecto corresponde al nodo ESP32 principal; no contiene un proyecto independiente del receptor ESP32-C3.
-
-El manual editable incluye las mismas vistas del esquema y de las dos caras de cobre. Los hashes de los archivos fuente y de las capturas se registran en [PROCEDENCIA.json](PROCEDENCIA.json).
