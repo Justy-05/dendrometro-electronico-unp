@@ -48,9 +48,3 @@ Compara las respuestas de ascenso y descenso al mismo diámetro de referencia. E
 ![Deriva térmica](06_deriva_termica.png)
 
 Muestra la variación de diámetro respecto a su media frente a la temperatura, únicamente en los 38 registros seleccionados. El ajuste indica **kT ≈ 0.119 µm/°C**, con **R² ≈ 0.0858**, una correlación baja. No demuestra ausencia de deriva en otras condiciones ni justifica una corrección general. En el TX la compensación está desactivada mediante `APPLY_THERMAL_COMP=false`; el coeficiente experimental sigue almacenado en el código.
-
-## Repetibilidad y alcance
-
-El Live Script también calcula y muestra una figura de repetibilidad de corto plazo a partir de `SD_ratio`, pero esa sección no contiene `exportgraphics` y no se entregó un PNG `05`. Se mantiene la numeración original, sin inventar una imagen faltante. La SD equivalente describe dispersión dentro de los puntos; no equivale a exactitud absoluta ni a repetibilidad entre campañas independientes.
-
-Las SD de calibración provienen de resúmenes de 20 lecturas por punto; esas muestras individuales no están incluidas. Los datos corresponden a caracterización del instrumento y no a una prueba en almendro.
