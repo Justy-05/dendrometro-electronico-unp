@@ -9,3 +9,5 @@
 *.png binary
 *.docx binary
 firmware/RX/*.ino whitespace=cr-at-eol,-blank-at-eof
+
+*.mlx binary

@@ -1,6 +1,6 @@
 # Evidencia de recepción LoRa y BLE
 
-Fuente: registro de nRF Connect proporcionado por el autor, fechado el 15 de diciembre de 2026. Se transcriben los cinco paquetes completos, sin publicar la dirección MAC del dispositivo. La fecha/hora es la del registro del celular, no una marca de adquisición del transmisor. Ver [CSV](../analisis/datos/recepcion_lora_2026-12-15.csv).
+Fuente: registro de nRF Connect proporcionado por el autor, fechado el 15 de diciembre de 2026. Se transcriben los cinco paquetes completos, sin publicar la dirección MAC del dispositivo. La fecha/hora es la del registro del celular, no una marca de adquisición del transmisor. Ver [CSV](datos/recepcion_lora_2026-12-15.csv).
 
 | Hora celular | Bloque | D (mm) | SD (µm) | RSSI (dBm) | SNR (dB) |
 | --- | --- | --- | --- | --- | --- |

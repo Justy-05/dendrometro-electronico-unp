@@ -18,7 +18,7 @@ La prueba histórica utilizó el RX diagnóstico v2. Por indicación del autor, 
 2. Elegir y cargar el [firmware de cada nodo](firmware/README.md). El archivo `firmware/dendrometro/dendrometro.ino` es ahora el transmisor completo entregado por el autor.
 3. Conectar el celular siguiendo la [guía de Serial Bluetooth Terminal](docs/OPERACION_CELULAR.md).
 4. Consultar la [evidencia y límites del enlace LoRa](docs/VALIDACION_LORA.md).
-5. Ejecutar el [análisis MATLAB y consultar los datos experimentales](analisis/README.md).
+5. Ejecutar el [resultados, datos y gráficas MATLAB](Resultados/README.md).
 6. Revisar los [planos mecánicos y las cotas pendientes](mecanica/README.md) antes de fabricar.
 
 ## Medición y calibración
@@ -39,7 +39,8 @@ Se incorpora el [manual HardwareX v02](documentacion/README.md) como documento p
 
 ## Materiales conservados
 
-- [Simulaciones LTspice originales](simulaciones/ltspice/README.md) y [MATLAB inicial](simulaciones/matlab/CODIGOS_PROYECTO_1.m).
+- [Simulaciones LTspice originales](simulaciones/ltspice/README.md).
+- [Resultados MATLAB entregados por el autor](Resultados/README.md): cinco gráficas, dos CSV y un Live Script. Sustituyen los scripts y resultados de MATLAB anteriores.
 - Firmware inicial ADS1115 y variantes anteriores de RX: disponibles solamente en el historial Git.
 - [Video proporcionado por el equipo](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk). Acceso no verificado en esta actualización.
 
