@@ -37,4 +37,3 @@ ID 1, 9600 baudios, 8N1, función 03. Direcciones indicadas como offsets base ce
 | 16 | Batería en mV |
 | 17 | Porcentaje de batería × 10 |
 
-Las etiquetas antiguas de Modbus Poll pueden representar HR14 como booleano; el TX actual usa un contador. `0x007F` fue observado con batería no disponible; no interpretar el cero de batería como una medición de descarga.
