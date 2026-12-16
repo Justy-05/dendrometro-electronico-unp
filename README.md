@@ -8,7 +8,7 @@ Integrantes: Crisanto Checa Justy Jair, Ruiz Lupuche David Israel y Viera Cabezu
 
 ## Estado del proyecto
 
-Actualización documental: 16 de diciembre de 2026. Se incorporan los materiales disponibles y la prueba de recepción del 15 de diciembre. Hay cinco paquetes LoRa consecutivos observados en el celular. Esto verifica el enlace en esa prueba; quedan pendientes las pruebas de alcance, autonomía y estabilidad prolongada. No se ha ejecutado un ensayo en almendro.
+Actualización documental: 16 de diciembre de 2026. Las capturas de esquema y PCB corresponden a la nueva carpeta `PCB_DENDROMETRO`, también actualizadas dentro del manual. Se incorporan los materiales disponibles y la prueba de recepción del 15 de diciembre. Hay cinco paquetes LoRa consecutivos observados en el celular. Esto verifica el enlace en esa prueba; quedan pendientes las pruebas de alcance, autonomía y estabilidad prolongada. No se ha ejecutado un ensayo en almendro.
 
 La prueba histórica utilizó el RX diagnóstico v2. Por indicación del autor, el árbol actual contiene solamente `firmware/dendrometro/dendrometro.ino` y `firmware/RX/RX.ino`. El RX entregado corresponde al terminal v3 previamente compilado y presenta los paquetes como texto organizado; su funcionamiento físico queda por confirmar. Ambos archivos se conservan sin cambios respecto a los entregados.
 

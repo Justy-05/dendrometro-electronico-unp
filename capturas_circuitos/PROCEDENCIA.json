@@ -1,0 +1,33 @@
+{
+  "fuente": "PCB_DENDROMETRO",
+  "fecha_actualizacion": "2026-12-16",
+  "exportador": "KiCad CLI 10.0.6; pdftoppm; PNG",
+  "archivos_fuente_sha256": {
+    "PCB_DENDROMETRO.kicad_pcb": "231388570242a772c04a91c6933a023e51d2db0fe5c61dd1a45824d2c3e2e679",
+    "PCB_DENDROMETRO.kicad_prl": "f3c04320b5f68712732e4ea89821a365127d7f49e6043c0f511f61bfbbd90cc3",
+    "PCB_DENDROMETRO.kicad_pro": "a32fb09a0d5ec0da976c235e197550b956705da1431bc11afadf105aeea018c8",
+    "PCB_DENDROMETRO.kicad_sch": "c401945f6e1d86cfc1f632875bc469eb1e57b20390df1c6102ed3cc79531c74c",
+    "~PCB_DENDROMETRO.kicad_pcb.lck": "6e61ebe75cd93f9630cd74debef01ff34dbcb511198bd5d12a209047c18bba4a"
+  },
+  "capturas_sha256": {
+    "01_esquema_general.png": "9c3954d7af1c08c0c26b16e2af1cbc8500acd1a2083f903dae08d581b05b5b51",
+    "02_proteccion_y_alimentacion.png": "c25cccbd0695ab18440a9713389c8a2de6c861180dac0fb9d83263346a406f04",
+    "03_acondicionamiento.png": "9311dc5dd4c0342c0a398b977d342eb24aacdbd82bf1f4e0ae61bbf38542e3ea",
+    "04_ESP32_y_ADS1115.png": "c78c24c120fc39196963711d8ad0363a89cb6a90b54ea16b14cd80af4e7f73dc",
+    "05_TMP117_RTC_OLED_RS485.png": "55fe67ae7b4d93ee8b889055e3d8eb0d099f69fce476a8ad4cc1b3ecebad8f23",
+    "06_microSD_y_LoRa.png": "20a1bb2c1f3cedf03576328be6267e0a37bf406ae180a9e485654f6c715a8f0e",
+    "07_PCB_vista_conjunta.png": "e6aaabc65d0023a840bbce5d8e148fcd517138877e9e6f0900be5b3e6c29b6ae",
+    "08_PCB_cara_BCu.png": "f2cbded46f9a41c6d9bb4e24450f18b536de4677ca048174bd385e4618f6aa56"
+  },
+  "capas_conjunto": [
+    "F.Cu",
+    "B.Cu",
+    "F.SilkS",
+    "Edge.Cuts"
+  ],
+  "capas_inferior": [
+    "B.Cu",
+    "Edge.Cuts"
+  ],
+  "espejado": false
+}
