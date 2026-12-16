@@ -1,6 +1,6 @@
 # Ver los datos completos en Android
 
-1. Alimentar el transmisor y el receptor. Para utilizar la salida ordenada, cargar previamente `RX_DENDRO_TERMINAL_v3`; esta versión fue compilada pero aún requiere confirmar su funcionamiento físico.
+1. Alimentar el transmisor y el receptor. Para utilizar la salida ordenada, cargar previamente [`firmware/RX/RX.ino`](../firmware/RX/RX.ino); esta versión fue compilada pero aún requiere confirmar su funcionamiento físico.
 2. Desconectar `DENDRO_RX` en nRF Connect y cerrar su conexión. El terminal necesita conectarse al receptor.
 3. Abrir **Serial Bluetooth Terminal**, de Kai Morich. Conceder los permisos de dispositivos cercanos/Bluetooth que solicite Android; versiones antiguas pueden requerir ubicación para buscar BLE.
 4. Abrir el menú **Devices / Dispositivos**, seleccionar **Bluetooth LE** e iniciar **Scan / Buscar**. Elegir `DENDRO_RX`. Es BLE: no buscar únicamente dispositivos Bluetooth clásicos emparejados.

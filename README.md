@@ -10,12 +10,12 @@ Integrantes: Crisanto Checa Justy Jair, Ruiz Lupuche David Israel y Viera Cabezu
 
 Actualización documental: 16 de diciembre de 2026. Se incorporan los materiales disponibles y la prueba de recepción del 15 de diciembre. Hay cinco paquetes LoRa consecutivos observados en el celular. Esto verifica el enlace en esa prueba; quedan pendientes las pruebas de alcance, autonomía y estabilidad prolongada. No se ha ejecutado un ensayo en almendro.
 
-El RX diagnóstico v2 se compiló y fue utilizado en la prueba. El RX terminal v3 también se compiló y presenta los paquetes como texto organizado; su funcionamiento físico queda por confirmar. El TX se conserva tal como fue proporcionado por el autor.
+La prueba histórica utilizó el RX diagnóstico v2. Por indicación del autor, el árbol actual contiene solamente `firmware/dendrometro/dendrometro.ino` y `firmware/RX/RX.ino`. El RX entregado corresponde al terminal v3 previamente compilado y presenta los paquetes como texto organizado; su funcionamiento físico queda por confirmar. Ambos archivos se conservan sin cambios respecto a los entregados.
 
 ## Guía de reproducción
 
 1. Revisar [conexiones y mapa Modbus](docs/CONEXIONES.md), las [capturas de circuitos](capturas_circuitos/README.md) y la [lista de materiales con costos pendientes](BOM_costos_por_completar.csv).
-2. Elegir y cargar el [firmware de cada nodo](firmware/README.md). El sketch antiguo `firmware/dendrometro` se conserva como antecedente; no corresponde a la adquisición actual.
+2. Elegir y cargar el [firmware de cada nodo](firmware/README.md). El archivo `firmware/dendrometro/dendrometro.ino` es ahora el transmisor completo entregado por el autor.
 3. Conectar el celular siguiendo la [guía de Serial Bluetooth Terminal](docs/OPERACION_CELULAR.md).
 4. Consultar la [evidencia y límites del enlace LoRa](docs/VALIDACION_LORA.md).
 5. Ejecutar el [análisis MATLAB y consultar los datos experimentales](analisis/README.md).
@@ -40,7 +40,7 @@ Se incorpora el [manual HardwareX v02](documentacion/README.md) como documento p
 ## Materiales conservados
 
 - [Simulaciones LTspice originales](simulaciones/ltspice/README.md) y [MATLAB inicial](simulaciones/matlab/CODIGOS_PROYECTO_1.m).
-- [Firmware inicial ADS1115](firmware/dendrometro/dendrometro.ino), como antecedente histórico.
+- Firmware inicial ADS1115 y variantes anteriores de RX: disponibles solamente en el historial Git.
 - [Video proporcionado por el equipo](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk). Acceso no verificado en esta actualización.
 
 Los archivos nativos de PCB no se incorporan: se publican únicamente las capturas solicitadas. Las cotas de agujeros, separadores y montaje completo siguen pendientes. El manual previo se complementa aquí con documentación actualizada; no se inventan resultados de campo ni precios.

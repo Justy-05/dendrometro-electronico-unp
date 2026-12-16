@@ -73,16 +73,38 @@ void startRadio() {
   }
 }
 
+String field(const String& packet,const char* key) {
+  String marker=String(",")+key+"=";
+  int at=packet.indexOf(marker);
+  if(at<0) return "NA";
+  int start=at+marker.length(), end=packet.indexOf(',',start);
+  return end<0 ? packet.substring(start) : packet.substring(start,end);
+}
+String formatPacket(const String& packet,uint32_t number,int rssi,float snr) {
+  if(!packet.startsWith("AVG,")) return "RX #"+String(number)+" | "+packet;
+  String text="\n--- MEDICION #"+String(number)+" ---\n";
+  text+="Diametro: "+field(packet,"D")+" mm\n";
+  text+="Radio: "+field(packet,"R")+" mm\n";
+  text+="Variacion: "+field(packet,"dD")+" um (ver ZERO)\n";
+  text+="Temperatura: "+field(packet,"T")+" C\n";
+  text+="Dispersion SD: "+field(packet,"SD")+" um\n";
+  String battery=field(packet,"Bat");
+  text+= battery=="NA" ? String("Bateria: no disponible\n") : "Bateria: "+battery+" V\n";
+  text+="Bloque TX: "+field(packet,"n")+" | Estado: "+field(packet,"st")+"\n";
+  text+="RSSI: "+String(rssi)+" dBm | SNR: "+String(snr,1)+" dB\n";
+  return text;
+}
+
 void setup() {
   Serial.begin(115200); delay(1500);
-  Serial.println("DENDRO RX DIAGNOSTICO v2 | Serial OK");
+  Serial.println("DENDRO RX TERMINAL v3 | Serial OK");
   NimBLEDevice::init("DENDRO_RX");
   server=NimBLEDevice::createServer();
   server->setCallbacks(&connectionCallbacks); server->advertiseOnDisconnect(true);
   auto* service=server->createService(SERVICE);
   tx=service->createCharacteristic(TX_UUID,NIMBLE_PROPERTY::READ | NIMBLE_PROPERTY::NOTIFY);
   service->createCharacteristic(RX_UUID,NIMBLE_PROPERTY::WRITE | NIMBLE_PROPERTY::WRITE_NR);
-  tx->setCallbacks(&txCallbacks); tx->setValue("DENDRO RX DIAGNOSTICO v2");
+  tx->setCallbacks(&txCallbacks); tx->setValue("DENDRO RX TERMINAL v3");
   service->start();
   auto* adv=NimBLEDevice::getAdvertising();
   // Anuncio pequeno con nombre. El servicio se descubre tras conectar.
@@ -101,7 +123,7 @@ void loop() {
   if(connected!=lastConnected || subscribed!=lastSubscribed) {
     Serial.printf("BLE conectado=%d Notify=%d\n",connected,subscribed);
     lastConnected=connected; lastSubscribed=subscribed;
-    if(subscribed) publish("TEST BLE OK | texto de prueba, NO medicion del sensor");
+    if(subscribed) publish("DENDRO_RX conectado. Esperando el siguiente promedio LoRa...");
   }
   if(radioOK) {
     int size=LoRa.parsePacket();
@@ -111,12 +133,12 @@ void loop() {
       int rssi=LoRa.packetRssi(); float snr=LoRa.packetSnr();
       ++packets;
       LoRa.receive();
-      publish("RX #"+String(packets)+" | "+payload+" | RSSI="+String(rssi)+" SNR="+String(snr,1));
+      publish(formatPacket(payload,packets,rssi,snr));
     }
   } else if(millis()-retryAt>=10000) startRadio();
   if(millis()-aliveAt>=5000) {
     aliveAt=millis();
-    publish("ALIVE | CON="+String(connected)+" NOTIFY="+String(subscribed)+" LORA="+(radioOK?String("OK"):String("ERROR"))+" RX="+String(packets)+" BLEerr="+String(notifyFailures));
+    Serial.println("ALIVE | CON="+String(connected)+" NOTIFY="+String(subscribed)+" LORA="+(radioOK?String("OK"):String("ERROR"))+" RX="+String(packets)+" BLEerr="+String(notifyFailures));
     if(!connected && !NimBLEDevice::getAdvertising()->isAdvertising())
       Serial.println(NimBLEDevice::getAdvertising()->start()?"ADV RESTART OK":"ADV RESTART ERROR");
   }
