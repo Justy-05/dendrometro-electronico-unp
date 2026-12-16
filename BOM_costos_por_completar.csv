@@ -26,14 +26,13 @@ C1,TX,Capacitor,10 µF,1,pc,0.4,0.4,"Local shop, Piura",Author-provided,Author-p
 C5,TX,Capacitor,47 µF,1,pc,0.4,0.4,"Local shop, Piura",Author-provided,Author-provided price; KiCad
 J1–J3,TX,Terminal blocks,3 positions; Model 404 and TMP117 connections,3,pc,1.5,4.5,"Local shop, Piura",Reference price,https://electronicajuana.pe/producto-categoria/partes-y-piezas/
 J5,TX,Battery connector,2 positions,1,pc,1.8,1.8,"Local shop, Piura",Reference price,https://mtlab.pe/categoria-producto/pcb/
-PCB1,TX,Fabricated PCB,PCB_DENDROMETRO,1,pc,50,50,"Local shop, Piura",Historical estimate,"Deliverable 1, p. 15"
+PCB1,TX,PCB principal de fabricación propia,PCB_DENDROMETRO; fabricada por los autores con materiales comprados en Piura,1,pc,34.50,34.50,Materiales comprados en Piura,Precio indicado por el autor,Confirmación del autor en la conversación
 RX1,RX,Microcontroller board,ESP32-C3 SuperMini,1,pc,25,25,"Local shop, Piura",Reference price,https://www.lcprojects-peru.com/esp32/
 CR1,RX,Capacitor,100 nF,1,pc,0.4,0.4,"Local shop, Piura",Author-provided,Author-provided price
 CR2,RX,Capacitor,47 µF,1,pc,0.4,0.4,"Local shop, Piura",Author-provided,Author-provided price
 PCB2,RX,Receiver PCB,Receiver PCB,1,pc,5.5,5.5,"Local shop, Piura",Reference price,https://mtlab.pe/producto/placa-de-baquelita-virgen-1-cara-para-fabricacion-de-pcb/
-M1,Mechanical,Mechanical support assembly,"Two steel plates, fasteners and sensor mount",1,set,,,"Local shop, Piura",,Author inventory
+M1,Mechanical,Base mecánica de fabricación propia,Base y soporte de acero con pernos y abrazaderas; fabricados por los autores con materiales comprados en Piura,1,set,30.00,30.00,Materiales comprados en Piura,Precio indicado por el autor,Confirmación del autor en la conversación
 BOX,Mechanical,Electronics enclosure,Electronics enclosure,1,pc,14.5,14.5,"Local shop, Piura",Reference price,https://isce.pe/shop/product/serplast-8x6x4-servicplast-caja-de-pase-8x6x4-200x150x100-4339
 CABLE,TX,Sensor interconnection cable,Sensor interconnection cable,1,set,9.8,9.8,"Local shop, Piura",Reference price,https://www.sodimac.com.pe/sodimac-pe/b/cable-utp-categor%C3%ADa-6
 AUX1,Accessory,USB–RS485 adapter,External PC adapter,1,pc,9.19,9.19,AliExpress – Weixinyuan-quan-1 Store,Order history,AliExpress order
-FUSE,TX,Fusible,Cartucho 5 × 20 mm; corriente por definir,1,pc,,,,,No figura separado del portafusible en el Excel
-CB1,TX,Condensador de sensado de batería,100 nF; si se instala en GPIO34,1,pc,,,,,Opcional del montaje; no cotizado en el Excel
+FUSE,TX,Fusible,Cartucho 5 × 20 mm; corriente nominal por confirmar,1,pc,0.50,0.50,Materiales comprados en Piura,Precio indicado por el autor,Confirmación del autor en la conversación

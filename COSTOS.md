@@ -1,23 +1,19 @@
 # Lista de materiales y costos
 
-[Excel proporcionado por el autor](BOM_Dendrometro.xlsx) · [Lista CSV con pendientes en blanco](BOM_costos_por_completar.csv).
+[Lista de materiales y precios](BOM_costos_por_completar.csv) · [Excel de origen](BOM_Dendrometro.xlsx).
 
-Los precios se transcriben del Excel y se expresan en soles peruanos (PEN). Se conserva por fila el proveedor, la base del precio y la referencia de origen. Las cotizaciones, compras, estimaciones y precios de referencia tienen distinta procedencia; no se verificaron nuevamente los enlaces ni su vigencia. Los identificadores corresponden al Excel y no deben confundirse con los de la lista anterior.
+Los importes se expresan en soles peruanos (PEN). El CSV incorpora los precios del Excel y las correcciones indicadas por el autor: fusible S/ 0.50, PCB principal S/ 34.50 y base completa S/ 30.00. El Excel se conserva como fuente original; para los importes del proyecto consultar el CSV y este resumen.
 
 | Concepto | Importe PEN |
 | --- | ---: |
-| Hardware con precio, sin soporte mecánico | 426.97 |
+| Hardware, incluida la base mecánica | 441.97 |
 | Adaptador USB–RS485 externo | 9.19 |
-| Subtotal con adaptador externo | 436.16 |
+| Total de materiales con adaptador externo | 451.16 |
 
-Son subtotales parciales; las partidas sin precio no se contabilizan como gratuitas. Los dos conjuntos RA-02 ya incluyen antena según el Excel, por lo que no se añade una partida duplicada de antenas.
+La base y la PCB principal fueron fabricadas por los autores con materiales comprados en Piura. Los S/ 30.00 de la base incluyen el soporte, los pernos y las abrazaderas. El fusible se compró en Piura por S/ 0.50; el portafusible permanece como partida separada.
 
-## Partidas pendientes
+No se utilizó el condensador de sensado de batería: se retiró esa partida del presupuesto. Se conservan los condensadores de desacoplo y filtrado que sí aparecen en la lista. Los conjuntos RA-02 incluyen sus antenas y no se duplican sus costos.
 
-- **M1, conjunto mecánico:** precio del conjunto de acero, placa perpendicular, tres piezas del soporte, pernos y demás fijaciones. El Excel lo agrupa en una sola partida sin importe.
-- **FUSE, cartucho fusible:** valor y precio pendientes; el Excel cotiza el portafusible, sin identificar por separado el cartucho.
-- **CB1, condensador de 100 nF del sensado de batería:** precio pendiente si se incorpora. Se mantiene separado de los condensadores de desacoplo ya listados.
+Las partidas listadas tienen precio. Falta registrar la corriente nominal del fusible. La mano de obra propia no tiene un importe separado. El proveedor, la base del precio y las referencias de las demás partidas se conservan como fueron proporcionados; no se verificó nuevamente la vigencia de las cotizaciones o enlaces.
 
-Estas partidas conservan precio unitario y subtotal vacíos en el CSV. Los consumibles, mano de obra y transporte local no aparecen desglosados: confirmar si están incluidos en las partidas de fabricación y montaje antes de cerrar el costo total.
-
-La hoja Summary contiene una cotización de flete y arancel de 89.36 PEN para envío a Estados Unidos. No se suma al costo base ni se presenta como transporte a Perú. El escenario de 525.52 PEN del Excel es únicamente la suma con esa cotización. El tipo de cambio y el valor del sensor se conservan tal como los proporcionó el autor.
+La hoja Summary del Excel original contiene una cotización de flete y arancel de 89.36 PEN para envío a Estados Unidos. Ese importe se excluye de los totales de esta página y no se presenta como transporte a Perú. Los totales de la hoja original no incluyen las correcciones posteriores del autor.
