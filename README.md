@@ -45,3 +45,5 @@ Se incorpora el [manual HardwareX v02](documentacion/README.md) como documento p
 - [Video proporcionado por el equipo](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk). Acceso no verificado.
 
 Los archivos nativos de PCB no se incorporan: se publican las capturas y los PDF de cobre solicitados. Las cotas de agujeros, separadores y montaje completo siguen pendientes. El manual previo se complementa aquí con las guías de operación y validación; no se inventan resultados de campo ni precios.
+
+[Visualización en Windows con Modbus Poll](docs/modbus_poll/README.md).

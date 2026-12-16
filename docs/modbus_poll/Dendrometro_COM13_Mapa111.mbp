@@ -1,0 +1,206 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ModbusPoll>
+   <FileSchema r="1" c="2" />
+   <Version major="14" minor="2" patch="0" build="2652" />
+   <dpi>96</dpi>
+   <WP left="26" right="920" top="26" bottom="475" ShowCmd="1" MaxPosX="-1" MaxPosY="-1" MinPosX="-1" MinPosY="-1" />
+   <ScanRate>1000</ScanRate>
+   <SlaveID>1</SlaveID>
+   <Enable>1</Enable>
+   <StopOnError>0</StopOnError>
+   <OneBased>0</OneBased>
+   <RowsDialog>4</RowsDialog>
+   <HideNames>0</HideNames>
+   <HexMode>0</HexMode>
+   <DisplayAddr>0</DisplayAddr>
+   <ColCount>2</ColCount>
+   <RowCount>15</RowCount>
+   <ColumnWidth>
+      <CW>5800</CW>
+      <CW>1800</CW>
+   </ColumnWidth>
+   <RowHight>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      <RH>200</RH>
+      </RowHight>
+   <ScrollPosV>0</ScrollPosV>
+   <ScrollPosH>0</ScrollPosH>
+   <FocusRow>1</FocusRow>
+   <FocusCol>2</FocusCol>
+   <LogText>
+      <Eachread>1</Eachread>
+      <Rate>1</Rate>
+      <LogChangedOnly>0</LogChangedOnly>
+      <LogErrors>0</LogErrors>
+      <LogErrorsOnly>0</LogErrorsOnly>
+      <LogAddress>0</LogAddress>
+      <LogDate>1</LogDate>
+      <TDelimiter>0</TDelimiter>
+      <LogMs>1</LogMs>
+      <Delimiter>1</Delimiter>
+      <AutoStart>0</AutoStart>
+      <Flush>1</Flush>
+      <Append>1</Append>
+      <NewLogFileAtMidnight>0</NewLogFileAtMidnight>
+      <InsertHeader>1</InsertHeader>
+      <NameCellsInTopRow>1</NameCellsInTopRow>
+      <PollDefinition>0</PollDefinition>
+      <LogName>Dendrometro mapa 1.11</LogName>
+      <FileName>dendrometro_mapa111.csv</FileName>
+   </LogText>
+   <LogExcel>
+      <Eachread>1</Eachread>
+      <Rate>1</Rate>
+      <StopAfter>1000</StopAfter>
+      <LogChangedOnly>0</LogChangedOnly>
+      <InsertHeader>1</InsertHeader>
+      <NameCellsInTopRow>1</NameCellsInTopRow>
+      <PollDefinition>1</PollDefinition>
+      <LogName>Type log name here</LogName>
+   </LogExcel>
+   <Data>
+      <Function>3</Function>
+      <Address>0</Address>
+      <Quantity>15</Quantity>
+      <EnronMode>0</EnronMode>
+      <Formats>
+         <F f="2" v="0.0" />
+         <F f="0" v="0" />
+         <F f="1" v="0" />
+         <F f="17" v="0" />
+         <F f="16" v="--" />
+         <F f="1" v="0" />
+         <F f="1" v="0" />
+         <F f="1" v="0" />
+         <F f="1" v="0" />
+         <F f="9" v="0" />
+         <F f="16" v="--" />
+         <F f="9" v="0" />
+         <F f="16" v="--" />
+         <F f="1" v="0" />
+         <F f="1" v="0" />
+         </Formats>
+      <Bytes>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         <B>0</B>
+         </Bytes>
+      <CellData>
+         <Cell idx="0">
+            <Colors />
+            <Compare compare1="0" compare2="0" conditional1="0" conditional2="0" cnc="0" />
+            <Name>HR0 Estado HEX (bits en guia)</Name>
+            <Font used="false" />
+         </Cell>
+         <Cell idx="1">
+            <Colors />
+            <Compare compare1="0" compare2="0" conditional1="0" conditional2="0" cnc="0" />
+            <Name>HR1 Temperatura TMP117 [C]</Name>
+            <Font used="false" />
+         </Cell>
+         <Cell idx="2">
+            <Colors />
+            <Compare compare1="0" compare2="0" conditional1="0" conditional2="0" cnc="0" />
+            <Name>HR2 Vexc A1 [V]</Name>
+            <Font used="false" />
+         </Cell>
+         <Cell idx="3">
+            <Colors />
+            <Compare compare1="0" compare2="0" conditional1="0" conditional2="0" cnc="0" />
+            <Name>HR3-4 Ratio A2/A1 [1; 5 dec.]</Name>
+            <Font used="false" />
+         </Cell>
+         <Cell idx="5">
+            <Colors />
+            <Compare compare1="0" compare2="0" conditional1="0" conditional2="0" cnc="0" />
+            <Name>HR5 Muestras validas (0..65535)</Name>
+            <Font used="false" />
+         </Cell>
+         <Cell idx="6">
+            <Colors />
+            <Compare compare1="0" compare2="0" conditional1="0" conditional2="0" cnc="0" />
+            <Name>HR6 RTC - anio</Name>
+            <Font used="false" />
+         </Cell>
+         <Cell idx="7">
+            <Colors />
+            <Compare compare1="0" compare2="0" conditional1="0" conditional2="0" cnc="0" />
+            <Name>HR7 RTC - MMDD</Name>
+            <Font used="false" />
+         </Cell>
+         <Cell idx="8">
+            <Colors />
+            <Compare compare1="0" compare2="0" conditional1="0" conditional2="0" cnc="0" />
+            <Name>HR8 RTC - HHMM</Name>
+            <Font used="false" />
+         </Cell>
+         <Cell idx="9">
+            <Colors />
+            <Compare compare1="0" compare2="0" conditional1="0" conditional2="0" cnc="0" />
+            <Name>HR9-10 Diametro calibrado [mm]</Name>
+            <Font used="false" />
+         </Cell>
+         <Cell idx="11">
+            <Colors />
+            <Compare compare1="0" compare2="0" conditional1="0" conditional2="0" cnc="0" />
+            <Name>HR11-12 Delta diametro [um]</Name>
+            <Font used="false" />
+         </Cell>
+         <Cell idx="13">
+            <Colors />
+            <Compare compare1="0" compare2="0" conditional1="0" conditional2="0" cnc="0" />
+            <Name>HR13 Contador de errores SD</Name>
+            <Font used="false" />
+         </Cell>
+         <Cell idx="14">
+            <Colors />
+            <Compare compare1="0" compare2="0" conditional1="0" conditional2="0" cnc="0" />
+            <Name>HR14 Version del mapa</Name>
+            <Font used="false" />
+         </Cell>
+         </CellData>
+      <Scales><Scale idx="1" x1="0" x2="100" y1="0" y2="1" precision="2" enabled="1" /><Scale idx="2" x1="0" x2="1000" y1="0" y2="1" precision="3" enabled="1" /><Scale idx="3" x1="0" x2="1000000" y1="0" y2="1" precision="5" enabled="1" /><Scale idx="9" x1="0" x2="1000" y1="0" y2="1" precision="3" enabled="1" /><Scale idx="14" x1="0" x2="100" y1="0" y2="1" precision="2" enabled="1" /></Scales><ValueNames />
+      <ChartSeries />
+      <BinNames />
+   </Data>
+</ModbusPoll>
