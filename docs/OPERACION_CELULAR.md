@@ -10,6 +10,8 @@
 
 ## Captura del receptor LoRa
 
-![Datos de DENDRO_RX en Serial Bluetooth Terminal](imagenes/terminal_ble.png)
+**Demostración con voltaje y estado de batería simulados.**
 
-La pantalla muestra el primer bloque recibido, con diámetro de 20.323 mm y temperatura de 32.79 °C.
+![Demostración de DENDRO_RX con batería simulada](imagenes/terminal_ble.png)
+
+La imagen ilustra el formato de un bloque recibido por LoRa. El voltaje de batería (3.84 V) y el estado (383) son valores simulados para la demostración.
