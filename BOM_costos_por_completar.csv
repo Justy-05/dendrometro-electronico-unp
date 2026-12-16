@@ -1,31 +1,39 @@
-﻿referencia,componente,cantidad,observacion,proveedor,moneda,precio_unitario,subtotal
-U1,ESP32 DevKit compatible,1,Procesador del transmisor,,,,
-S1,Model 404,1,Anotar variante y resistencia nominal reales,,,,
-U2,ADS1115 en módulo,1,Dirección 0x49,,,,
-U3,TMP117 en módulo,1,Dirección 0x48,,,,
-U4,MCP6002 en PDIP de 8 pines,1,Buffer de diagnóstico,,,,
-U5,DS3231 en módulo,1,Dirección 0x68,,,,
-DS1,OLED I2C de 128 por 64,1,Dirección prevista 0x3C,,,,
-JSD1,Módulo lector microSD,1,Compatibilidad eléctrica por comprobar,,,,
-SD1,Tarjeta microSD,1,Capacidad y formato por registrar,,,,
-U6,UART a RS485 automático,1,Lógica compatible con 3.3 V,,,,
-U7,RA-02 de 433 MHz,1,Antena compatible; parte en validación,,,,
-P1,Celda Li-ion protegida 1S,1,Capacidad real por completar,,,,
-P2,Módulo J5019,1,Modelo y función de carga por verificar,,,,
-P3,MP1584EN en módulo,1,Salida auxiliar ajustada a 3.3 V,,,,
-R1,Resistencia de filtro 1 kΩ,1,Trayectoria de diagnóstico,,,,
-C1,Condensador de filtro 4.7 µF,1,Trayectoria de diagnóstico,,,,
-RB1 RB2,Resistencias de batería 100 kΩ,2,Solo si se habilita sensado GPIO34,,,,
-CB1,Condensador 100 nF,1,Nodo de sensado de batería,,,,
-RX1,ESP32-C3 SuperMini,1,Receptor desmontable,,,,
-RX2,RA-02 de 433 MHz,1,Segundo módulo de radio,,,,
-ANT,Antenas compatibles con cada radio,2,No se demuestra alcance en esta versión,,,,
-CR1,Condensador 100 nF,1,Junto al RA-02 receptor,,,,
-CR2,Condensador 47 µF,1,Junto al RA-02 receptor; respetar polaridad,,,,
-CAD,Placas principales de acero,2,180 × 60 × 2.15 mm cada una,,,,
-CAB,UTP Cat6,Según montaje,Aproximadamente 2 m para TMP117,,,,
-DEC,Desacoplo de 100 nF,Según PCB,Uno cerca de cada integrado sin desacoplo local,,,,
-CON,Borneras y conectores polarizados,Según PCB,Identificar alimentación y señales,,,,
-PRO,Protección y desconexión de batería,Por definir,Dimensionar según batería y corriente medidas,,,,
-PCB,PCB portadora de una cara,Según diseño,Archivo B.Cu original aún no incluido,,,,
-MEC,Tornillos abrazadera y separadores,Por medir,No se asignan diámetros supuestos,,,,
+referencia,subsistema,componente,especificacion,cantidad,unidad,precio_unitario_PEN,subtotal_PEN,proveedor,base_precio,fuente
+S1,TX,Linear displacement sensor,TT Electronics Model 404 / 404R10KL1.0,1,pc,86.47,86.47,Unikey Electronics Pte. Ltd.,Proforma,"USO261006051400, 06 Oct 2026; USD 25.16 x 3.437; https://www.unikeyic.com"
+U1,TX,Operational amplifier,"MCP6002, DIP-8",1,pc,6,6,"Local shop, Piura",Author-provided,"Deliverable 2, p. 26"
+U5,TX,ADC module,ADS1115,1,pc,25,25,"Local shop, Piura",Author-provided,"Deliverable 2, p. 26"
+U4,TX,Microcontroller board,"ESP32 DevKit, 38 pins",1,pc,30,30,"Local shop, Piura",Local quote,Local quotation
+S2,TX,Temperature sensor,TMP117 module,1,pc,39.65,39.65,AliExpress – Shop1104398400 Store,Order history,AliExpress order
+U6,TX,Real-time clock,"DS3231 module, without battery",1,pc,10.36,10.36,AliExpress – AITEXM ROBOT Choice Store,Order history,AliExpress order
+RTC-BAT,TX,RTC backup cell,CR2032,1,pc,3,3,Electrónica Piura,Local proforma,Proforma 004415
+DS1,TX,OLED display,"SSD1306, 0.96 in, 128 × 64",1,pc,6.9,6.9,AliExpress – UMLIFE Store,Order history,AliExpress order
+J4,TX,microSD reader,SPI module,1,pc,6.9,6.9,AliExpress – Shop1105208782 Store,Order history,AliExpress order
+SD1,TX,microSD card,16 GB,1,pc,32,32,Electrónica Piura,Local proforma,"Proforma 004415, 11 Sep 2026"
+U9,TX,RS485 module,"MAX3485, TTL–RS485",1,pc,5.19,5.19,AliExpress – Realpoy Module Wholesale Store,Order history,AliExpress order
+U7 / RX2,TX/RX,LoRa radio with antenna,"RA-02 / SX1278 433 MHz, radio + antenna",2,set,16.69,33.38,AliExpress – Simple Robot Store,Order history,AliExpress order
+BAT1,TX,Battery,"18650 Li-ion, 3.7 V",1,pc,7,7,"Local shop, Piura",Author-provided,Author-provided price
+U2,TX,Charging and boost assembly,Li-ion charging and DC-DC module,1,set,3.92,3.92,AliExpress – TENSTAR ROBOT Store,Order history,AliExpress order
+U3,TX,Buck converter,MP1584EN,1,pc,5.9,5.9,AliExpress – Shop1105235948 Store,Order history,AliExpress order
+BAT-H,TX,Battery holder,Single 18650,1,pc,1.5,1.5,"Local shop, Piura",Local quote,Local quotation
+F1,TX,Fuse holder,5 × 20 mm,1,pc,7.5,7.5,"Local shop, Piura",Author-provided,Author-provided price
+D1,TX,Diode,1N5408,1,pc,0.5,0.5,"Local shop, Piura",Author-provided,Author-provided price
+D2–D4,TX,Indicator LEDs,Indicator LEDs,3,pc,0.3,0.9,"Local shop, Piura",Author-provided,Author-provided price; KiCad
+R1,TX,Resistor,10 kΩ,1,pc,0.1,0.1,"Local shop, Piura",Reference price,https://joslinperu.com/producto/resistencias-1-4w/
+R2–R3,TX,Resistor,100 kΩ,2,pc,0.1,0.2,"Local shop, Piura",Reference price,https://joslinperu.com/producto/resistencias-1-4w/
+R4–R6,TX,Resistor,1 kΩ; LED current limiting,3,pc,0.1,0.3,"Local shop, Piura",Reference price,https://joslinperu.com/producto/resistencias-1-4w/
+"C2,C3,C4,C6",TX,Capacitor,100 nF,4,pc,0.4,1.6,"Local shop, Piura",Author-provided,Author-provided price; KiCad
+C1,TX,Capacitor,10 µF,1,pc,0.4,0.4,"Local shop, Piura",Author-provided,Author-provided price; KiCad
+C5,TX,Capacitor,47 µF,1,pc,0.4,0.4,"Local shop, Piura",Author-provided,Author-provided price; KiCad
+J1–J3,TX,Terminal blocks,3 positions; Model 404 and TMP117 connections,3,pc,1.5,4.5,"Local shop, Piura",Reference price,https://electronicajuana.pe/producto-categoria/partes-y-piezas/
+J5,TX,Battery connector,2 positions,1,pc,1.8,1.8,"Local shop, Piura",Reference price,https://mtlab.pe/categoria-producto/pcb/
+PCB1,TX,Fabricated PCB,PCB_DENDROMETRO,1,pc,50,50,"Local shop, Piura",Historical estimate,"Deliverable 1, p. 15"
+RX1,RX,Microcontroller board,ESP32-C3 SuperMini,1,pc,25,25,"Local shop, Piura",Reference price,https://www.lcprojects-peru.com/esp32/
+CR1,RX,Capacitor,100 nF,1,pc,0.4,0.4,"Local shop, Piura",Author-provided,Author-provided price
+CR2,RX,Capacitor,47 µF,1,pc,0.4,0.4,"Local shop, Piura",Author-provided,Author-provided price
+PCB2,RX,Receiver PCB,Receiver PCB,1,pc,5.5,5.5,"Local shop, Piura",Reference price,https://mtlab.pe/producto/placa-de-baquelita-virgen-1-cara-para-fabricacion-de-pcb/
+M1,Mechanical,Mechanical support assembly,"Two steel plates, fasteners and sensor mount",1,set,,,"Local shop, Piura",,Author inventory
+BOX,Mechanical,Electronics enclosure,Electronics enclosure,1,pc,14.5,14.5,"Local shop, Piura",Reference price,https://isce.pe/shop/product/serplast-8x6x4-servicplast-caja-de-pase-8x6x4-200x150x100-4339
+CABLE,TX,Sensor interconnection cable,Sensor interconnection cable,1,set,9.8,9.8,"Local shop, Piura",Reference price,https://www.sodimac.com.pe/sodimac-pe/b/cable-utp-categor%C3%ADa-6
+AUX1,Accessory,USB–RS485 adapter,External PC adapter,1,pc,9.19,9.19,AliExpress – Weixinyuan-quan-1 Store,Order history,AliExpress order
+FUSE,TX,Fusible,Cartucho 5 × 20 mm; corriente por definir,1,pc,,,,,No figura separado del portafusible en el Excel
+CB1,TX,Condensador de sensado de batería,100 nF; si se instala en GPIO34,1,pc,,,,,Opcional del montaje; no cotizado en el Excel

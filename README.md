@@ -14,7 +14,7 @@ La prueba histórica utilizó el RX diagnóstico v2. Por indicación del autor, 
 
 ## Guía de reproducción
 
-1. Revisar [conexiones y mapa Modbus](docs/CONEXIONES.md), las [capturas de circuitos](capturas_circuitos/README.md) y la [lista de materiales con costos pendientes](BOM_costos_por_completar.csv).
+1. Revisar [conexiones y mapa Modbus](docs/CONEXIONES.md), las [capturas de circuitos](capturas_circuitos/README.md) y la [lista de materiales y costos](COSTOS.md).
 2. Elegir y cargar el [firmware de cada nodo](firmware/README.md). El archivo `firmware/dendrometro/dendrometro.ino` es ahora el transmisor completo entregado por el autor.
 3. Conectar el celular siguiendo la [guía de Serial Bluetooth Terminal](docs/OPERACION_CELULAR.md).
 4. Consultar la [evidencia y límites del enlace LoRa](docs/VALIDACION_LORA.md).
