@@ -8,7 +8,7 @@ Integrantes: Crisanto Checa Justy Jair, Ruiz Lupuche David Israel y Viera Cabezu
 
 ## Estado del proyecto
 
-Actualización documental: 16 de diciembre de 2026. Las capturas de esquema y PCB corresponden a la nueva carpeta `PCB_DENDROMETRO`, también actualizadas dentro del manual. Se incorporan los materiales disponibles y la prueba de recepción del 15 de diciembre. Hay cinco paquetes LoRa consecutivos observados en el celular. Esto verifica el enlace en esa prueba; quedan pendientes las pruebas de alcance, autonomía y estabilidad prolongada. No se ha ejecutado un ensayo en almendro.
+El repositorio contiene el esquema, las caras F.Cu y B.Cu por separado, el firmware y los materiales de caracterización del instrumento. Hay cinco paquetes LoRa consecutivos observados en el celular. Esto verifica el enlace en esa prueba; quedan pendientes las pruebas de alcance, autonomía y estabilidad prolongada. No se ha ejecutado un ensayo en almendro.
 
 La prueba histórica utilizó el RX diagnóstico v2. Por indicación del autor, el árbol actual contiene solamente `firmware/dendrometro/dendrometro.ino` y `firmware/RX/RX.ino`. El RX entregado corresponde al terminal v3 previamente compilado y presenta los paquetes como texto organizado; su funcionamiento físico queda por confirmar. Ambos archivos se conservan sin cambios respecto a los entregados.
 
@@ -35,13 +35,13 @@ La primera prueba comprueba la respuesta eléctrica del Model 404. El análisis 
 
 ## Manual editable
 
-Se incorpora el [manual HardwareX v02](documentacion/README.md) como documento previo, con una nota que identifica las actualizaciones de LoRa posteriores.
+Se incorpora el [manual HardwareX v02](documentacion/README.md) como documento previo, con referencias a la evidencia LoRa y a los códigos del repositorio.
 
 ## Materiales conservados
 
 - [Simulaciones LTspice originales](simulaciones/ltspice/README.md).
 - [Resultados MATLAB entregados por el autor](Resultados/README.md): cinco gráficas, dos CSV y un Live Script. Sustituyen los scripts y resultados de MATLAB anteriores.
 - Firmware inicial ADS1115 y variantes anteriores de RX: disponibles solamente en el historial Git.
-- [Video proporcionado por el equipo](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk). Acceso no verificado en esta actualización.
+- [Video proporcionado por el equipo](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk). Acceso no verificado.
 
-Los archivos nativos de PCB no se incorporan: se publican únicamente las capturas solicitadas. Las cotas de agujeros, separadores y montaje completo siguen pendientes. El manual previo se complementa aquí con documentación actualizada; no se inventan resultados de campo ni precios.
+Los archivos nativos de PCB no se incorporan: se publican las capturas y los PDF de cobre solicitados. Las cotas de agujeros, separadores y montaje completo siguen pendientes. El manual previo se complementa aquí con las guías de operación y validación; no se inventan resultados de campo ni precios.

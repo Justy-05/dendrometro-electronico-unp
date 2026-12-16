@@ -2,7 +2,7 @@
 
 | Archivo | Función | Verificación disponible |
 | --- | --- | --- |
-| [dendrometro/dendrometro.ino](dendrometro/dendrometro.ino) | TX ESP32: adquisición ADS1115/TMP117, calibración, OLED, RTC, SD, Modbus RTU y transmisión LoRa de promedio/SD de 60 muestras válidas. | Archivo entregado por el autor; idéntico al TX previamente incorporado. No recompilado en esta sustitución. |
+| [dendrometro/dendrometro.ino](dendrometro/dendrometro.ino) | TX ESP32: adquisición ADS1115/TMP117, calibración, OLED, RTC, SD, Modbus RTU y transmisión LoRa de promedio/SD de 60 muestras válidas. | Archivo entregado por el autor; idéntico al TX previamente incorporado. No recompilado en esta revisión. |
 | [RX/RX.ino](RX/RX.ino) | RX ESP32-C3: recibe LoRa, organiza cada medición y la publica por BLE Nordic UART como DENDRO_RX. ALIVE solamente por Serial. | Archivo entregado como RX_lora/RX.ino; idéntico al RX terminal v3 previamente compilado. Validación física de esta presentación pendiente. |
 
 Se incluyen solamente los dos sketches indicados por el autor. El firmware inicial ADS1115 y las variantes anteriores de RX se retiraron del árbol actual; permanecen en el historial Git.
@@ -25,7 +25,7 @@ BLE: nombre `DENDRO_RX`, servicio Nordic UART `6E400001-B5A3-F393-E0A9-E50E24DCC
 
 Dependencias exactas: consultar los `#include` del sketch. Requiere Wire, SPI, SD, Adafruit ADS1X15, RTClib, Adafruit GFX/SSD1306, ModbusRTU y LoRa, además de sus dependencias. TMP117 se lee directamente mediante Wire; no requiere una biblioteca Adafruit TMP117. Confirmar placa ESP32 y las conexiones antes de cargar.
 
-La medición local se actualiza aproximadamente cada segundo. Cada bloque de 60 muestras válidas genera promedio y SD muestral y se envía a SD/LoRa. En la prueba los paquetes tardaron aproximadamente 72–75 s entre sí: no asumir un período exacto de un minuto. `n` es el número de bloque, no el número de muestras.
+La medición local se obtiene aproximadamente cada segundo. Cada bloque de 60 muestras válidas genera promedio y SD muestral y se envía a SD/LoRa. En la prueba los paquetes tardaron aproximadamente 72–75 s entre sí: no asumir un período exacto de un minuto. `n` es el número de bloque, no el número de muestras.
 
 `APPLY_THERMAL_COMP=false`. Revisar `ENABLE_BATTERY`: desactivarlo si no está instalado el divisor de batería previsto. `Bat=NA` indica dato no disponible. La orden de cero `Z` es volátil; no implica persistencia tras reinicio. Verificar el cero antes de interpretar `dD`.
 

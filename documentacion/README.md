@@ -1,9 +1,9 @@
-# Manual HardwareX v02: documento previo
+# Manual HardwareX
 
-[Descargar manual editable](Manual_HardwareX_dendrometro_v02.docx). Se conserva como documento previo a la confirmación del enlace LoRa. Sus indicaciones de comunicación pendientes quedan actualizadas por [la evidencia posterior](../docs/VALIDACION_LORA.md), [el firmware actual](../firmware/README.md) y [la guía del celular](../docs/OPERACION_CELULAR.md).
+[Descargar manual editable](Manual_HardwareX_dendrometro_v02.docx).
 
-Los costos están pendientes de completar y las cotas mecánicas incompletas se mantienen explícitas. Este documento es un borrador técnico, no un artículo aceptado ni una validación en planta.
+El manual describe la construcción y caracterización del dendrómetro. Incluye el esquema y cada cara de cobre por separado. Los PDF F.Cu y B.Cu se encuentran en la [galería de circuito y PCB](../capturas_circuitos/README.md).
 
-Las gráficas integradas en este manual previo no se actualizaron al sustituir los resultados MATLAB del repositorio. El conjunto actual de imágenes, datos y código es exclusivamente el de [Resultados](../Resultados/README.md).
+Para el firmware y la recepción en el celular, consultar [los códigos](../firmware/README.md), [la evidencia LoRa](../docs/VALIDACION_LORA.md) y [la guía de operación](../docs/OPERACION_CELULAR.md). Las gráficas integradas en el documento corresponden a su edición previa; el conjunto de datos, imágenes y código MATLAB del repositorio está en [Resultados](../Resultados/README.md).
 
-PCB actualizada el 16 de diciembre de 2026: las ocho capturas integradas y las referencias a los archivos KiCad se sustituyeron por las de la carpeta `PCB_DENDROMETRO`. Consultar la [galería y procedencia actual](../capturas_circuitos/README.md). Esta actualización de PCB no modifica los resultados MATLAB integrados ni acredita una nueva prueba física.
+Los costos y las cotas mecánicas incompletas quedan pendientes. El documento es un borrador técnico, sin validación en planta.

@@ -17,7 +17,7 @@ Esta carpeta sustituye los archivos, resultados y gráficas anteriores de MATLAB
 3. Abrir `graficas.mlx` y pulsar **Run / Ejecutar**. El script comienza con `clear`, `clc` y `close all`; guardar el trabajo abierto previamente.
 4. Consultar las métricas en la salida del Live Script. Las llamadas `exportgraphics` generan PNG a 300 ppp en la carpeta actual y pueden sobrescribir las imágenes incluidas.
 
-El archivo recibido se inspeccionó para documentar sus operaciones; no se ejecutó nuevamente en esta sustitución. Utiliza `readtable`, `polyfit` y `exportgraphics`; la versión de MATLAB usada para crear este `.mlx` no fue declarada.
+El archivo recibido se inspeccionó para documentar sus operaciones; no se ejecutó nuevamente en esta revisión. Utiliza `readtable`, `polyfit` y `exportgraphics`; la versión de MATLAB usada para crear este `.mlx` no fue declarada.
 
 ## Gráficas y descripción
 
