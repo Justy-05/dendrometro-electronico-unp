@@ -48,4 +48,4 @@ Los archivos nativos de PCB no se incorporan: se publican las capturas y los PDF
 
 [Visualización en Windows con Modbus Poll](docs/modbus_poll/README.md).
 
-[PCB del receptor RX](capturas_circuitos/rx/README.md) — esquema, distribución de componentes y PDF de cobre inferior.
+[PCB del receptor RX](capturas_circuitos/rx/README.md) — esquema y PDF de cobre inferior.
