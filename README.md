@@ -8,9 +8,7 @@ Integrantes: Crisanto Checa Justy Jair, Ruiz Lupuche David Israel y Viera Cabezu
 
 ## Estado del proyecto
 
-El repositorio contiene el esquema, las caras F.Cu y B.Cu por separado, el firmware y los materiales de caracterización del instrumento. Hay cinco paquetes LoRa consecutivos observados en el celular. Esto verifica el enlace en esa prueba; quedan pendientes las pruebas de alcance, autonomía y estabilidad prolongada. No se ha ejecutado un ensayo en almendro.
-
-La prueba histórica utilizó el RX diagnóstico v2. Por indicación del autor, el árbol actual contiene solamente `firmware/transmisor/dendrometro/dendrometro.ino` y `firmware/receptor/RX/RX.ino`. El RX entregado corresponde al terminal v3 previamente compilado y presenta los paquetes como texto organizado; su funcionamiento físico queda por confirmar. Ambos archivos se conservan sin cambios respecto a los entregados.
+El repositorio contiene el esquema, las caras F.Cu y B.Cu por separado, el firmware y los materiales de caracterización del instrumento. Hay cinco paquetes LoRa consecutivos observados en el celular. Esto verifica el enlace en esa prueba; quedan pendientes las pruebas de alcance, autonomía y estabilidad prolongada. 
 
 ## Guía de reproducción
 
