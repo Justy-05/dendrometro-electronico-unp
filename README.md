@@ -47,3 +47,5 @@ Se incorpora el [manual HardwareX v02](documentacion/README.md) como documento p
 Los archivos nativos de PCB no se incorporan: se publican las capturas y los PDF de cobre solicitados. Las cotas de agujeros, separadores y montaje completo siguen pendientes. El manual previo se complementa aquí con las guías de operación y validación; no se inventan resultados de campo ni precios.
 
 [Visualización en Windows con Modbus Poll](docs/modbus_poll/README.md).
+
+[PCB del receptor RX](capturas_circuitos/rx/README.md) — esquema, distribución de componentes y PDF de cobre inferior.
