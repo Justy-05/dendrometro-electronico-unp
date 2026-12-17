@@ -1,6 +1,6 @@
 # Base y soporte del dendrómetro
 
-[Descargar PDF de piezas y moldes](Base_dendrometro_moldes.pdf).
+[Descargar PDF de piezas y moldes](planos/Base_dendrometro_moldes.pdf).
 
 El PDF incluye una vista del conjunto y moldes planos a escala 1:1:
 

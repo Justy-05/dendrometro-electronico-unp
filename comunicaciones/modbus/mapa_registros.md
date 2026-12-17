@@ -36,4 +36,3 @@ ID 1, 9600 baudios, 8N1, función 03. Direcciones indicadas como offsets base ce
 | 15 | Versión de mapa: 110 |
 | 16 | Batería en mV |
 | 17 | Porcentaje de batería × 10 |
-

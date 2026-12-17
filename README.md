@@ -10,16 +10,16 @@ Integrantes: Crisanto Checa Justy Jair, Ruiz Lupuche David Israel y Viera Cabezu
 
 El repositorio contiene el esquema, las caras F.Cu y B.Cu por separado, el firmware y los materiales de caracterización del instrumento. Hay cinco paquetes LoRa consecutivos observados en el celular. Esto verifica el enlace en esa prueba; quedan pendientes las pruebas de alcance, autonomía y estabilidad prolongada. No se ha ejecutado un ensayo en almendro.
 
-La prueba histórica utilizó el RX diagnóstico v2. Por indicación del autor, el árbol actual contiene solamente `firmware/dendrometro/dendrometro.ino` y `firmware/RX/RX.ino`. El RX entregado corresponde al terminal v3 previamente compilado y presenta los paquetes como texto organizado; su funcionamiento físico queda por confirmar. Ambos archivos se conservan sin cambios respecto a los entregados.
+La prueba histórica utilizó el RX diagnóstico v2. Por indicación del autor, el árbol actual contiene solamente `firmware/transmisor/dendrometro/dendrometro.ino` y `firmware/receptor/RX/RX.ino`. El RX entregado corresponde al terminal v3 previamente compilado y presenta los paquetes como texto organizado; su funcionamiento físico queda por confirmar. Ambos archivos se conservan sin cambios respecto a los entregados.
 
 ## Guía de reproducción
 
-1. Revisar [conexiones y mapa Modbus](docs/CONEXIONES.md), las [capturas de circuitos](capturas_circuitos/README.md) y la [lista de materiales y costos](COSTOS.md).
-2. Elegir y cargar el [firmware de cada nodo](firmware/README.md). El archivo `firmware/dendrometro/dendrometro.ino` es ahora el transmisor completo entregado por el autor.
-3. Conectar el celular siguiendo la [guía de Serial Bluetooth Terminal](docs/OPERACION_CELULAR.md).
-4. Consultar la [evidencia y límites del enlace LoRa](docs/VALIDACION_LORA.md).
-5. Ejecutar el [resultados, datos y gráficas MATLAB](Resultados/README.md).
-6. Revisar los [planos mecánicos y las cotas pendientes](mecanica/README.md) antes de fabricar.
+1. Revisar [conexiones y mapa Modbus](comunicaciones/modbus/mapa_registros.md), las [capturas de circuitos](hardware/pcb_tx/imagenes/README.md) y la [lista de materiales y costos](bom/COSTOS.md).
+2. Elegir y cargar el [firmware de cada nodo](firmware/README.md). El archivo `firmware/transmisor/dendrometro/dendrometro.ino` es ahora el transmisor completo entregado por el autor.
+3. Conectar el celular siguiendo la [guía de Serial Bluetooth Terminal](comunicaciones/ble/OPERACION_CELULAR.md).
+4. Consultar la [evidencia y límites del enlace LoRa](comunicaciones/lora/VALIDACION_LORA.md).
+5. Consultar los [resultados, datos y gráficas MATLAB](results/README.md).
+6. Revisar los [planos mecánicos y las cotas pendientes](hardware/mecanica/README.md) antes de fabricar.
 
 ## Medición y calibración
 
@@ -35,17 +35,17 @@ La primera prueba comprueba la respuesta eléctrica del Model 404. El análisis 
 
 ## Manual editable
 
-El [manual HardwareX](documentacion/README.md) está disponible en formato Word.
+El [manual HardwareX](docs/README.md) está disponible en formato Word.
 
 ## Materiales conservados
 
-- [Simulaciones LTspice originales](simulaciones/ltspice/README.md).
-- [Resultados MATLAB entregados por el autor](Resultados/README.md): cinco gráficas, dos CSV y un Live Script. Sustituyen los scripts y resultados de MATLAB anteriores.
+- [Simulaciones LTspice originales](hardware/ltspice/README.md).
+- [Resultados MATLAB entregados por el autor](results/README.md): cinco gráficas, dos CSV y un Live Script. Sustituyen los scripts y resultados de MATLAB anteriores.
 - Firmware inicial ADS1115 y variantes anteriores de RX: disponibles solamente en el historial Git.
 - [Video proporcionado por el equipo](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk). Acceso no verificado.
 
 Los archivos nativos de PCB no se incorporan: se publican las capturas y los PDF de cobre solicitados. Las cotas de agujeros, separadores y montaje completo siguen pendientes. Las guías de operación y validación complementan el manual.
 
-[Visualización en Windows con Modbus Poll](docs/modbus_poll/README.md).
+[Visualización en Windows con Modbus Poll](comunicaciones/modbus/modbus_poll/README.md).
 
-[PCB del receptor RX](capturas_circuitos/rx/README.md) — esquema y PDF de cobre inferior.
+[PCB del receptor RX](hardware/pcb_rx/imagenes/README.md) — esquema y PDF de cobre inferior.
