@@ -14,4 +14,4 @@
 
 ![Demostración de DENDRO_RX con batería simulada](terminal_ble.png)
 
-La imagen ilustra el formato de un bloque recibido por LoRa. El voltaje de batería (3.84 V) y el estado (383) son valores simulados para la demostración.
+La imagen ilustra el formato de un bloque recibido por LoRa.
