@@ -35,7 +35,7 @@ La primera prueba comprueba la respuesta eléctrica del Model 404. El análisis 
 
 ## Manual editable
 
-Se incorpora el [manual HardwareX v02](documentacion/README.md) como documento previo, con referencias a la evidencia LoRa y a los códigos del repositorio.
+El [manual HardwareX](documentacion/README.md) está disponible en formato Word.
 
 ## Materiales conservados
 
@@ -44,7 +44,7 @@ Se incorpora el [manual HardwareX v02](documentacion/README.md) como documento p
 - Firmware inicial ADS1115 y variantes anteriores de RX: disponibles solamente en el historial Git.
 - [Video proporcionado por el equipo](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk). Acceso no verificado.
 
-Los archivos nativos de PCB no se incorporan: se publican las capturas y los PDF de cobre solicitados. Las cotas de agujeros, separadores y montaje completo siguen pendientes. El manual previo se complementa aquí con las guías de operación y validación; no se inventan resultados de campo ni precios.
+Los archivos nativos de PCB no se incorporan: se publican las capturas y los PDF de cobre solicitados. Las cotas de agujeros, separadores y montaje completo siguen pendientes. Las guías de operación y validación complementan el manual.
 
 [Visualización en Windows con Modbus Poll](docs/modbus_poll/README.md).
 
