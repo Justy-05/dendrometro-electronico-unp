@@ -43,7 +43,3 @@ El [manual HardwareX](docs/README.md) está disponible en formato Word.
 - [Video proporcionado por el equipo](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk). Acceso no verificado.
 
 Los archivos nativos de PCB no se incorporan: se publican las capturas y los PDF de cobre solicitados. Las cotas de agujeros, separadores y montaje completo siguen pendientes. Las guías de operación y validación complementan el manual.
-
-[Visualización en Windows con Modbus Poll](comunicaciones/modbus/modbus_poll/README.md).
-
-[PCB del receptor RX](hardware/pcb_rx/imagenes/README.md) — esquema y PDF de cobre inferior.
