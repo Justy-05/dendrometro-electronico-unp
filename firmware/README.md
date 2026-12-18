@@ -1,9 +1,9 @@
 # Firmware y compilación
 
-| Archivo | Función | Verificación disponible |
-| --- | --- | --- |
-| [dendrometro/dendrometro.ino](transmisor/dendrometro/dendrometro.ino) | TX ESP32: adquisición ADS1115/TMP117, calibración, OLED, RTC, SD, Modbus RTU y transmisión LoRa de promedio/SD de 60 muestras válidas. | Archivo entregado por el autor; idéntico al TX previamente incorporado. No recompilado en esta revisión. |
-| [RX/RX.ino](receptor/RX/RX.ino) | RX ESP32-C3: recibe LoRa, organiza cada medición y la publica por BLE Nordic UART como DENDRO_RX. ALIVE solamente por Serial. | Archivo entregado como RX_lora/RX.ino; idéntico al RX terminal v3 previamente compilado. Validación física de esta presentación pendiente. |
+| Archivo | Función |
+| --- | --- |
+| [dendrometro/dendrometro.ino](transmisor/dendrometro/dendrometro.ino) | TX ESP32: adquisición ADS1115/TMP117, calibración, OLED, RTC, SD, Modbus RTU y transmisión LoRa de promedio/SD de 60 muestras válidas.|
+| [RX/RX.ino](receptor/RX/RX.ino) | RX ESP32-C3: recibe LoRa, organiza cada medición y la publica por BLE Nordic UART como DENDRO_RX. ALIVE solamente por Serial.|
 
 Se incluyen solamente los dos sketches indicados por el autor. El firmware inicial ADS1115 y las variantes anteriores de RX se retiraron del árbol actual; permanecen en el historial Git.
 
