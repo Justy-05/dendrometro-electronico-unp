@@ -11,4 +11,4 @@ El PDF incluye una vista del conjunto y moldes planos a escala 1:1:
 
 El soporte se sitúa frente a la zona media de la placa perpendicular, con A y C al ras del borde del hueco. Las letras y colores del PDF identifican cada pieza.
 
-Imprimir al 100 %, sin ajustar a página, y comprobar la regla de 50 mm. La longitud del vaciado y las uniones no están acotadas para fabricación; las líneas discontinuas de la hoja 2 son orientativas. El espesor previamente indicado de 2.15 mm debe verificarse por pieza.
+Imprimir al 100 %, sin ajustar a página, y comprobar la regla de 50 mm. La longitud del vaciado y las uniones no están acotadas para fabricación; las líneas discontinuas de la hoja 2 son orientativas.
