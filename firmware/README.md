@@ -25,8 +25,6 @@ Dependencias exactas: consultar los `#include` del sketch. Requiere Wire, SPI, S
 
 La medición local se obtiene aproximadamente cada segundo. Cada bloque de 60 muestras válidas genera promedio y SD muestral y se envía a SD/LoRa. En la prueba los paquetes tardaron aproximadamente 72–75 s entre sí: no asumir un período exacto de un minuto. `n` es el número de bloque, no el número de muestras.
 
-`APPLY_THERMAL_COMP=false`. Revisar `ENABLE_BATTERY`: desactivarlo si no está instalado el divisor de batería previsto. `Bat=NA` indica dato no disponible. La orden de cero `Z` es volátil; no implica persistencia tras reinicio. Verificar el cero antes de interpretar `dD`.
-
 ## Parámetros comunes de radio
 
 433 MHz; SF7; ancho de banda 125 kHz; codificación 4/5; CRC activado; sync word `0x12`. TX usa SPI 4 MHz y RX SPI 1 MHz; esa diferencia del bus local no impide la compatibilidad radio. En el Ra-02 se espera `RegVersion=0x12`: `0x00` indica que debe revisarse la comunicación SPI/alimentación, sin identificar por sí solo la causa.
