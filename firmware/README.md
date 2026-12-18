@@ -19,8 +19,6 @@ arduino-cli compile --fqbn esp32:esp32:esp32c3:CDCOnBoot=cdc firmware/receptor/R
 
 Las compilaciones ya realizadas finalizaron correctamente: v2 ocupa 595527 bytes de programa y v3 598689 bytes; ambos 23832 bytes de RAM estática. No confundir compilación con una prueba en hardware de v3.
 
-BLE: nombre `DENDRO_RX`, servicio Nordic UART `6E400001-B5A3-F393-E0A9-E50E24DCCA9E`, característica TX `6E400003-B5A3-F393-E0A9-E50E24DCCA9E` con notificaciones, RX `6E400002-B5A3-F393-E0A9-E50E24DCCA9E` para escritura. El código usa `onSubscribe`; no depende de `getSubscribedCount`, ausente en la versión utilizada.
-
 ## Transmisor
 
 Dependencias exactas: consultar los `#include` del sketch. Requiere Wire, SPI, SD, Adafruit ADS1X15, RTClib, Adafruit GFX/SSD1306, ModbusRTU y LoRa, además de sus dependencias. TMP117 se lee directamente mediante Wire; no requiere una biblioteca Adafruit TMP117. Confirmar placa ESP32 y las conexiones antes de cargar.
