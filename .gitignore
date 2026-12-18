@@ -48,3 +48,4 @@ node_modules/
 Thumbs.db
 Desktop.ini
 ~$*
+*.kicad_prl

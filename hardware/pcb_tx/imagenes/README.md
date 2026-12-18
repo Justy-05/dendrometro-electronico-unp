@@ -55,3 +55,5 @@ Las imágenes reproducen cada PDF por separado, conservando su orientación y co
 ## PCB del receptor
 
 [Ver el esquema y la cara B.Cu del receptor LoRa y Bluetooth](../../pcb_rx/imagenes/README.md).
+
+[Archivos editables del proyecto KiCad](../kicad/README.md).

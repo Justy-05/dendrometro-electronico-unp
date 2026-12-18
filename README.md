@@ -42,4 +42,8 @@ El [manual HardwareX](docs/README.md) está disponible en formato Word.
 - Firmware inicial ADS1115 y variantes anteriores de RX: disponibles solamente en el historial Git.
 - [Video proporcionado por el equipo](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk). Acceso no verificado.
 
-Los archivos nativos de PCB no se incorporan: se publican las capturas y los PDF de cobre solicitados. Las cotas de agujeros, separadores y montaje completo siguen pendientes. Las guías de operación y validación complementan el manual.
+Los diseños editables están disponibles para [TX](hardware/pcb_tx/kicad/README.md) y [RX](hardware/pcb_rx/kicad/README.md), junto con las capturas y los PDF de cobre. Las cotas de agujeros, separadores y montaje completo siguen pendientes. Las guías de operación y validación complementan el manual.
+
+## Licencias
+
+El diseño original se comparte bajo CERN-OHL-P-2.0, el firmware original bajo MIT y la documentación original bajo CC BY 4.0. Consultar el [alcance y los textos de licencia](LICENSE).

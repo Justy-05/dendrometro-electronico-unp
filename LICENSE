@@ -1,0 +1,11 @@
+Licencias del proyecto Dendrómetro electrónico de bajo costo
+
+Copyright (c) 2026 Crisanto Checa Justy Jair, Ruiz Lupuche David Israel y Viera Cabezudo Aarón Eduardo.
+
+- Diseño original de PCB y planos mecánicos originales en hardware/: CERN-OHL-P-2.0. Texto: LICENSES/CERN-OHL-P-2.0.txt.
+- Firmware original del transmisor y del receptor en firmware/: MIT. Texto y aviso de copyright: LICENSES/MIT.txt.
+- Manual, guías e imágenes originales del equipo: CC BY 4.0. Texto: LICENSES/CC-BY-4.0.txt. Para la atribución, conservar el nombre del proyecto, los autores y el enlace al repositorio.
+
+Las bibliotecas, modelos, capturas y demás materiales de terceros conservan sus licencias y avisos de origen. Los elementos procedentes de las bibliotecas oficiales de KiCad se rigen por las condiciones de esas bibliotecas: https://www.kicad.org/libraries/license/ . Este archivo no asigna una licencia adicional a los conjuntos de datos, ni a software o diseños de terceros.
+
+Fuente del proyecto: https://github.com/Justy-05/dendrometro-electronico-unp

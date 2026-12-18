@@ -11,3 +11,5 @@ El receptor recibe los paquetes LoRa del transmisor y los muestra en el teléfon
 ![Cara inferior de cobre de la PCB del receptor](cobre_inferior_rx.png)
 
 [Descargar el PDF de la cara B.Cu](RX-B_Cu.pdf).
+
+[Archivos editables del proyecto KiCad](../kicad/README.md).
