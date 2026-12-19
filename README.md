@@ -2,9 +2,9 @@
 
 Sensor TT Electronics Model 404, adquisición con ESP32 y ADS1115, Modbus RTU RS485 y enlace LoRa a un receptor ESP32-C3 con Bluetooth LE.
 
-Universidad Nacional de Piura · Facultad de Ciencias · Ingeniería Electrónica y Telecomunicaciones. Curso: Instrumentación Industrial – Unidad II: Medición de variables industriales.
+Universidad Nacional de Piura · Facultad de Ciencias · Ingeniería Electrónica y Telecomunicaciones. Curso: Instrumentación Industrial
 
-Integrantes: Crisanto Checa Justy Jair, Ruiz Lupuche David Israel y Viera Cabezudo Aarón Eduardo.
+Integrantes: Crisanto Checa Justy Jhair, Ruiz Lupuche David Israel y Viera Cabezudo Aarón Eduardo.
 
 ## Estado del proyecto
 
