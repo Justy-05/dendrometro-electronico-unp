@@ -10,6 +10,8 @@ Integrantes: Crisanto Checa Justy Jair, Ruiz Lupuche David Israel y Viera Cabezu
 
 El repositorio contiene el esquema, las caras F.Cu y B.Cu por separado, el firmware y los materiales de caracterización del instrumento. Hay cinco paquetes LoRa consecutivos observados en el celular. Esto verifica el enlace en esa prueba; quedan pendientes las pruebas de alcance, autonomía y estabilidad prolongada. 
 
+[Evidencias del dendrómetro](evidencias/README.md): video de funcionamiento y demostración del análisis en MATLAB.
+
 ## Guía de reproducción
 
 1. Revisar [conexiones y mapa Modbus](comunicaciones/modbus/mapa_registros.md), las [capturas de circuitos](hardware/pcb_tx/imagenes/README.md) y la [lista de materiales y costos](bom/COSTOS.md).
