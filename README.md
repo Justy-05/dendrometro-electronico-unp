@@ -23,7 +23,7 @@ El repositorio contiene el esquema, las caras F.Cu y B.Cu por separado, el firmw
 
 ## Medición y calibración
 
-La medición actual utiliza `ratio = A2 / A1`, donde A2 es el cursor directo y A1 la excitación. La ecuación obtenida es:
+La medición actual utiliza `ratio = A0 / A1`, donde A0 es la salida del Buffer - Filtro y A1 la excitación. La ecuación obtenida es:
 
 ```text
 D_mm = 32.5540351972 - 12.2675969460 × ratio
