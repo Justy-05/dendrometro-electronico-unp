@@ -42,9 +42,9 @@ El [manual HardwareX](docs/README.md) está disponible en formato Word.
 - [Simulaciones LTspice originales](hardware/ltspice/README.md).
 - [Resultados MATLAB entregados por el autor](results/README.md): cinco gráficas, dos CSV y un Live Script. Sustituyen los scripts y resultados de MATLAB anteriores.
 - Firmware inicial ADS1115 y variantes anteriores de RX: disponibles solamente en el historial Git.
-- [Video proporcionado por el equipo](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk). Acceso no verificado.
+- [Video proporcionado por el equipo](https://drive.google.com/file/d/1jHjx38-a_gF0szyOFwH00OkmpxvjwBh-/view?usp=drivesdk).
 
-Los diseños editables están disponibles para [TX](hardware/pcb_tx/kicad/README.md) y [RX](hardware/pcb_rx/kicad/README.md), junto con las capturas y los PDF de cobre. Las cotas de agujeros, separadores y montaje completo siguen pendientes. Las guías de operación y validación complementan el manual.
+Los diseños editables están disponibles para [TX](hardware/pcb_tx/kicad/README.md) y [RX](hardware/pcb_rx/kicad/README.md), junto con las capturas y los PDF de cobre.
 
 ## Licencias
 
