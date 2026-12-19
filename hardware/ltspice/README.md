@@ -66,8 +66,6 @@ La simulación abarca 120 s y limita el paso temporal máximo a 0,1 s. Las direc
 
 ## Alcance y limitaciones
 
-`UniversalOpamp2` es un modelo genérico parametrizado; no es el macromodelo oficial del MCP6002. La carga `RADC=10Meg` es una aproximación de prueba y no reproduce el comportamiento completo del ADS1115. Los comentarios de los esquemas remiten a un archivo «LEEME» que no se recibió; esta documentación describe únicamente los archivos disponibles.
+`UniversalOpamp2` es un modelo genérico parametrizado; no es el macromodelo oficial del MCP6002. La carga `RADC=10Meg` es una aproximación de prueba y no reproduce el comportamiento completo del ADS1115.
 
 Estos esquemas se limitan al acondicionamiento analógico. No simulan el firmware, la conversión digital, Modbus RTU, el transceptor RS485 ni el enlace LoRa.
-
-Los originales `.asc` se conservan byte a byte. Los archivos de ejecución regenerables se excluyen mediante el `.gitignore` de la raíz. Las capturas y resultados que se usen como evidencia pueden guardarse posteriormente en una carpeta `evidencias/`.
