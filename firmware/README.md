@@ -17,8 +17,6 @@ Entorno verificado: ESP32 Arduino core **3.3.12**, NimBLE-Arduino **2.6.0**, pla
 arduino-cli compile --fqbn esp32:esp32:esp32c3:CDCOnBoot=cdc firmware/receptor/RX
 ```
 
-Las compilaciones ya realizadas finalizaron correctamente: v2 ocupa 595527 bytes de programa y v3 598689 bytes; ambos 23832 bytes de RAM estática. No confundir compilación con una prueba en hardware de v3.
-
 ## Transmisor
 
 Dependencias exactas: consultar los `#include` del sketch. Requiere Wire, SPI, SD, Adafruit ADS1X15, RTClib, Adafruit GFX/SSD1306, ModbusRTU y LoRa, además de sus dependencias. TMP117 se lee directamente mediante Wire; no requiere una biblioteca Adafruit TMP117. Confirmar placa ESP32 y las conexiones antes de cargar.
