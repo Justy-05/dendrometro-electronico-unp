@@ -2,7 +2,8 @@
 
 ## Video de funcionamiento
 
-[Ver o descargar el video del montaje y la lectura de datos](funcionamiento_dendrometro.mp4).
+- [Ver el video en Google Drive](https://drive.google.com/file/d/1bVFDz3kVkpjcL5ZzivvbdusFZ6EczgSU/view?usp=drive_link)
+- [Descargar el MP4 desde GitHub](https://raw.githubusercontent.com/Justy-05/dendrometro-electronico-unp/main/evidencias/funcionamiento_dendrometro.mp4)
 
 La grabación dura 1 min 22 s. Al comienzo se ve el soporte del sensor montado en una rama. Hacia los 25 s se observa la pantalla OLED del transmisor, cerca de los 50 s se ven registros en Modbus Poll y alrededor de los 75 s aparece la terminal Bluetooth en el celular. El video documenta el montaje y la visualización de lecturas durante esa demostración.
 
