@@ -51,9 +51,3 @@ Cara superior de cobre, con sus pistas y pads. [Consultar o descargar el PDF F.C
 Cara inferior de cobre, con sus pistas, pads y zonas. [Consultar o descargar el PDF B.Cu](PCB_DENDROMETRO-B_Cu.pdf).
 
 Las imágenes reproducen cada PDF por separado, conservando su orientación y colores. Para imprimir, utilizar el PDF correspondiente y comprobar escala y orientación según el proceso de fabricación.
-
-## PCB del receptor
-
-[Ver el esquema y la cara B.Cu del receptor LoRa y Bluetooth](../../pcb_rx/imagenes/README.md).
-
-[Archivos editables del proyecto KiCad](../kicad/README.md).
